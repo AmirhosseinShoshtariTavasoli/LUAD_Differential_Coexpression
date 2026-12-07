@@ -1,0 +1,53 @@
+{
+  "status": "COMPLETE_DEVELOPMENT_ABLATION_REVIEW_REQUIRED",
+  "scenarios": [
+    "UNEQUAL_DENSE",
+    "SPARSE_HUB",
+    "SPARSE_HETEROGENEOUS",
+    "SPARSE_IMBALANCED",
+    "SPARSE_HEAVY_TAILS",
+    "SPARSE_NUISANCE",
+    "SPARSE_NULL"
+  ],
+  "replicates": 210,
+  "lambdas": [
+    0.0,
+    0.5,
+    1.0,
+    1.5,
+    2.0
+  ],
+  "densities": [
+    0.005,
+    0.01,
+    0.02
+  ],
+  "budgets": [
+    36,
+    71,
+    143
+  ],
+  "methods": 7,
+  "rows": 8820,
+  "summary_rows": 294,
+  "prior_rows_compared": 1680,
+  "prior_metric_mismatches": {},
+  "prototype_lambda": 1.0,
+  "prototype_density": 0.01,
+  "step93d2_archive_sha256": "6ffe1d197eeed8a86d697ae1a1fe16703a72730613366f769b730dcb50b5edf3",
+  "step93c_archive_sha256": "692e44306e3485ff21c766769b43e3ec3198bad2636e43fd7893f2e6023ed33d",
+  "script_sha256": "195cb469f3e95756c4e35cd473a8fc504a842d0793f93086851d0fc3d2228626",
+  "numpy_version": "2.5.5",
+  "networkx_version": "3.7",
+  "runtime_seconds": 28.712482300001284,
+  "primary_cohort_used_for_tuning": false,
+  "holdout_accessed": false,
+  "real_expression_accessed": false,
+  "algorithm_frozen": false,
+  "performance_claim_authorized": false,
+  "output_hashes": {
+    "Step94A_Design.md": "785f6cd28d5351e649a5d5804c4ed7ede4cc89e68f6deeb8ec17c71e9260b99c",
+    "Step94A_Replicate_Metrics.csv": "3b3a614bad9b9a56481f57fb6865e08d8a6f7618c853a02375025856a92f5721",
+    "Step94A_Grid_Summary.csv": "27f4bc9132b02d147da06f1b7c38c037d313b10f5f5fbf15ad98ee6bc1105060"
+  }
+}

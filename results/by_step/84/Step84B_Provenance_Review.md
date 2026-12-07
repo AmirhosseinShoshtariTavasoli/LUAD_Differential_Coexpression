@@ -1,0 +1,5 @@
+# Cohort provenance review
+GSE75037: British Columbia Cancer Research Centre / EDRN / Canary Foundation, processed at UT Southwestern (Girard et al. 2016, PMID 27354471, https://pmc.ncbi.nlm.nih.gov/articles/PMC5492382/).
+GSE32863: Vancouver General Hospital and British Columbia Cancer Agency Tumor Tissue Repository, EDRN (Selamat et al. 2012, PMID 22613842, https://pmc.ncbi.nlm.nih.gov/articles/PMC3396362/).
+GSE140343: Chinese LUAD cohort, Xu et al. 2020, PMID 32649877 (https://pubmed.ncbi.nlm.nih.gov/32649877/); associated proteomics are not independent patients.
+Shared source and patient labels are strong evidence of possible donor reuse; lack of identical GSM IDs is not evidence of independence. No exact-label match is not proof of independence either. Full GSE32863 metadata comparison is required; other original cohorts and TCGA donor-level independence not established. No expression downloaded or inspected. Candidate roles must remain pending until adjudication; any replacement must be frozen by dated protocol amendment before outcome access.

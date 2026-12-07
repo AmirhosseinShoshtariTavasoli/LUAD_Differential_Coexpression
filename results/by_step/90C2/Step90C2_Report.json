@@ -1,0 +1,28 @@
+{
+  "status": "COMPLETE_COMPETITIVE_PRESERVATION_REVIEW_REQUIRED",
+  "genes": 994,
+  "pairs": 77,
+  "modules": 34,
+  "hypotheses": 68,
+  "permutations_per_module": 20000,
+  "seed": 9002026,
+  "testable": 68,
+  "density_reject": 30,
+  "pattern_reject": 32,
+  "both_reject": 29,
+  "either_reject": 33,
+  "qc_archive_sha256": "5a389e79d7d24037f76ed70f7e6f41d2fb5bbe6bd12039ffefe47d908ece7a83",
+  "local_matrix_sha256": "f1c9a5a823279a9eb411b6d584ef4d2e3dd50c8f89e692b4229bfbf137ca9389",
+  "reference_archive_sha256": "72d8a045fb4ba52437d6ce580dacbb6ee0999e1f6f8332145e3ee50df63b1522",
+  "script_sha256": "99fe31e3d1f9fae1acf13a0df95effc5471ef708349944cce7928579e755a6bf",
+  "holdout_accessed": false,
+  "differential_module_analysis_performed": false,
+  "phase13_tuning_authorized": false,
+  "note": "Competitive gene-label null conditional on label exchangeability; not full NetRep, not equality or causal inference. Holm across 68 tests, separate from edge families. No new module selection.",
+  "output_hashes": {
+    "Module_Design.md": "d3fba8eb810f953d027b762fdaf50f6646c48d79d6660bc76d99d3062a65edbe",
+    "Step90C2_All_Tests.csv": "8c8448873b9091c366c5b9751c7b0f7d1690d783874f43d24afdea3552a5b044",
+    "Step90C2_Analysis_Lock.json": "679d69690650c139bbe891ff84ce520db5d0aaba22e57e4688e0e8d01f642c4c",
+    "Step90C2_Module_Summary.csv": "62d3d451a66c64470af5cabd5bf05adc68d29a1b8b6ae38e753b1e48474e42a0"
+  }
+}

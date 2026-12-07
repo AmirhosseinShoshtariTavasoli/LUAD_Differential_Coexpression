@@ -1,0 +1,18 @@
+Covariate,Category,Count
+Sex,female,33
+Sex,male,44
+Smoking_Original,NA,3
+Smoking_Original,current smoker,10
+Smoking_Original,never smoker,34
+Smoking_Original,smoker,30
+Smoking_Binary,MISSING,3
+Smoking_Binary,NEVER,34
+Smoking_Binary,REPORTED_SMOKER,40
+Tumor_Stage,1A,28
+Tumor_Stage,1B,22
+Tumor_Stage,2A,5
+Tumor_Stage,2B,6
+Tumor_Stage,3A,8
+Tumor_Stage,3B,2
+Tumor_Stage,4,4
+Tumor_Stage,NA,2

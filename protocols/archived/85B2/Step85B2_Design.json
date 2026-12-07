@@ -1,0 +1,189 @@
+{
+  "training_seed": 8522026,
+  "screening_seed": 18522026,
+  "power_seed": 28522026,
+  "bootstrap_seed": 38522026,
+  "training_replicates": 200000,
+  "screening_replicates": 200000,
+  "power_replicates": 10000,
+  "sizes": [
+    40,
+    49,
+    77
+  ],
+  "fit_nulls": [
+    [
+      "gauss_r0_low",
+      0.0,
+      0.0,
+      0.2,
+      "normal",
+      false
+    ],
+    [
+      "gauss_r05_high",
+      0.5,
+      0.5,
+      0.75,
+      "normal",
+      false
+    ],
+    [
+      "gauss_rneg_shift",
+      -0.5,
+      -0.5,
+      0.5,
+      "normal",
+      true
+    ],
+    [
+      "gauss_r08_shift",
+      0.8,
+      0.8,
+      0.5,
+      "normal",
+      true
+    ],
+    [
+      "t5_shift",
+      0.5,
+      0.5,
+      0.5,
+      "t5",
+      true
+    ],
+    [
+      "contaminated_shift",
+      0.5,
+      0.5,
+      0.5,
+      "contaminated",
+      true
+    ],
+    [
+      "asymmetric_tails",
+      0.5,
+      0.5,
+      0.5,
+      "asymmetric",
+      true
+    ]
+  ],
+  "screen_nulls": [
+    [
+      "gauss_r0_low",
+      0.0,
+      0.0,
+      0.2,
+      "normal",
+      false
+    ],
+    [
+      "gauss_r05_high",
+      0.5,
+      0.5,
+      0.75,
+      "normal",
+      false
+    ],
+    [
+      "gauss_rneg_shift",
+      -0.5,
+      -0.5,
+      0.5,
+      "normal",
+      true
+    ],
+    [
+      "gauss_r08_shift",
+      0.8,
+      0.8,
+      0.5,
+      "normal",
+      true
+    ],
+    [
+      "t5_shift",
+      0.5,
+      0.5,
+      0.5,
+      "t5",
+      true
+    ],
+    [
+      "contaminated_shift",
+      0.5,
+      0.5,
+      0.5,
+      "contaminated",
+      true
+    ],
+    [
+      "asymmetric_tails",
+      0.5,
+      0.5,
+      0.5,
+      "asymmetric",
+      true
+    ],
+    [
+      "stress_rneg_high",
+      -0.8,
+      -0.8,
+      0.85,
+      "normal",
+      true
+    ],
+    [
+      "stress_t5_low",
+      0.0,
+      0.0,
+      0.15,
+      "t5",
+      true
+    ],
+    [
+      "stress_asymmetric_negative",
+      -0.5,
+      -0.5,
+      0.75,
+      "asymmetric",
+      true
+    ],
+    [
+      "stress_contam_low",
+      0.8,
+      0.8,
+      0.15,
+      "contaminated",
+      true
+    ],
+    [
+      "stress_asymmetric_reverse",
+      0.5,
+      0.5,
+      0.5,
+      "asymmetric_reverse",
+      true
+    ]
+  ],
+  "alphas": [
+    0.05,
+    0.01,
+    0.00025
+  ],
+  "tolerances": [
+    1.2,
+    1.2,
+    1.5
+  ],
+  "screen_cells": 1296,
+  "MC_tail": 1.9290123456790123e-05,
+  "limitations": [
+    "Screening only; candidate choice and thresholds must be locked before an independent final calibration.",
+    "Simulation envelopes apply to specified distributions and sample sizes only, not universal Pearson nulls.",
+    "Envelope cutoffs are not general p-values; Holm implementation and joint-family error require separate validation.",
+    "Bootstrap pilot is not powered for rare-tail evaluation.",
+    "No automatic method selection or authorization."
+  ]
+}

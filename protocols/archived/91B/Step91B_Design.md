@@ -1,0 +1,2 @@
+# Step91B descriptive design
+Descriptive post-primary residual correlations and stage strata. No p-values, no calibrated decision cutoffs applied to sensitivity models. No imputation, no new edge selection; full-family mean withheld if any edge undefined. Stage stratification is not causal adjustment; stage II-IV combines heterogeneous disease stages. Unmeasured purity, cell composition and batch remain limitations. No holdout access or Phase13 tuning.

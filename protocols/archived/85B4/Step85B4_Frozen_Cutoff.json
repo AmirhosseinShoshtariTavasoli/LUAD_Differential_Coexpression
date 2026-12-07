@@ -1,0 +1,9 @@
+{
+  "n": 77,
+  "alpha": 0.05,
+  "cutoff": 2.0385066923250004,
+  "native_cutoff": 1.6651513534046944,
+  "edge_sha256": "882f0b03290995f1c5fe32783a44f195ea6cd216d67b39ab0dfdaa91cbe06eb7",
+  "design_sha256": "9bfa81e0c04853d3ae66a9ce0aeaada7a1d44225f2275342d51b70f20ab13cc6",
+  "fit_sha256": "fab0be36f90e1e8e9e803b8266b6f3922f668bc0b2abfc9453de7ecfc35e5404"
+}

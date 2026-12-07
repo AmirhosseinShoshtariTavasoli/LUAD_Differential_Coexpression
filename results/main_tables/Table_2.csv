@@ -1,0 +1,6 @@
+﻿Cohort / configuration,Agree,Opposite,Agreement (%),Mean aligned Δr
+GSE19804: discovery,198,0,100.00,1.0032
+GSE32863: unadjusted,164,34,82.83,0.2806
+GSE32863: batch-adjusted,163,35,82.32,0.2888
+GSE32863: batch + beadchip,165,33,83.33,0.2978
+GSE40419: primary validation,179,19,90.40,0.4407

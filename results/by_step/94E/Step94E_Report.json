@@ -1,0 +1,62 @@
+{
+  "status": "PASS_FINAL_METHODOLOGICAL_ASSESSMENT",
+  "archives_verified": 9,
+  "output_hashes_verified": 39,
+  "frozen_code_hashes_verified": 8,
+  "fresh_replicates": 700,
+  "fresh_rows": 14000,
+  "simulation_summaries_verified": 140,
+  "simulation_contrasts_verified": 6,
+  "holdout_pairs": 49,
+  "holdout_genes": 998,
+  "holdout_edges": 59940,
+  "testable_edge_records": 59928,
+  "unique_testable_gene_pairs": 28027,
+  "module_records": 1678,
+  "evaluated_modules": 82,
+  "holdout_contrasts_verified": 8,
+  "primary_simulation_f1_difference": -0.007500896712473413,
+  "primary_simulation_f1_interval": [
+    -0.008638945981616467,
+    -0.006261124263777666
+  ],
+  "primary_holdout_agreement_difference": -0.004704704704704632,
+  "candidate_holdout": {
+    "Method": "REPRODUCIBILITY_PENALIZED",
+    "Frozen_Edges": 9990,
+    "Testable": 9986,
+    "Agreement": 8822,
+    "Agreement_All": 0.8830830830830831,
+    "Agreement_Testable": 0.8834284494873554,
+    "Mean_Aligned_Delta": 0.3584784641664931,
+    "Median_Aligned_Delta": 0.3685932476974015,
+    "Evaluated_Modules": 13,
+    "Positive_Modules": 12
+  },
+  "superiority_established": false,
+  "algorithm_frozen": true,
+  "new_expression_accessed": false,
+  "new_correlations_computed": false,
+  "holdout_used_for_tuning": false,
+  "performance_claim_authorized": false,
+  "source_archive_hashes": {
+    "Step94A_Ablation_Review_Package.zip": "fda1a2ea1039880cee205fc3374465055d3cb5b7b1a63e2de0705d85d29e58a4",
+    "Step94B_Algorithm_Freeze_Review_Package.zip": "342f4dde7c6d595e491f59b335d16e0efe566761b6c69dc67dc1ad42ccba6ad9",
+    "Step94C_Fresh_Simulation_Review_Package.zip": "5642c5e37f694026fdcd56d40f624814595a39a78a759a8f44e2a4517e4530dc",
+    "Step94D1_Holdout_Metadata_Review_Package.zip": "b160826e54b3d8c4a1a5e995c9cd675a24874694e744ba71697730d68f60f9cb",
+    "Step94D2_Holdout_Schema_Review_Package.zip": "3db32b8e7301e65f91f199f8c125978b644a89896f8b2364caa5bb305e021b5e",
+    "Step94D3A_Uniform_Source_Preflight_Review_Package.zip": "da16472f51d478243a7c2c2ae0465be3965f81f0f596d9405886bcefbfa772f9",
+    "Step94D3B_Uniform_Mapping_Review_Package.zip": "0998b06f9b96d5a90fe4439a1d9433d31c093dc972f5312e8b173e627d674f8a",
+    "Step94D3C_Holdout_QC_Review_Package.zip": "e5fc5c92780924b4d9de53b33c38505acde9f5bb78db2d4a599012ba80279d74",
+    "Step94D4_Holdout_Evaluation_Review_Package.zip": "0859662967a3e414ecd0fd4f14dafd37324eee46238df2618c6c4e3b203dc54c"
+  },
+  "script_sha256": "d02e244034a4c35456f9841b4bfbad9a7af955bab976e6f42f4ceaefa55938c2",
+  "note": "Archive-only audit; no raw correlation or module mean recomputation. All real-cohort comparisons descriptive; no algorithm superiority claim.",
+  "output_hashes": {
+    "Step94E_Assessment.md": "ed40873fa3e850109349684bac7557aa6d601aea169ae66b4ff159c2c258fb99",
+    "Step94E_Fresh_Simulation_Overall.csv": "1c6b5c140b8ef249b5b8c5020f8f28dc95a31bbcdfbf137c7ce988e6afec17bd",
+    "Step94E_Holdout_Contrasts.csv": "42dfecbcaf55fe66a49dd2b0ecc552d4690772c41deb0c0eecde7ab4872eac0d",
+    "Step94E_Holdout_Overall.csv": "065c4aa9a48f9779971b70d494a6251bbcc18f6caf9ee563616aba364660953b",
+    "Step94E_Simulation_Contrasts.csv": "3ff2b93334fab413b74ce9d486cbc1520acf9184253727721866d6edfd43dd04"
+  }
+}

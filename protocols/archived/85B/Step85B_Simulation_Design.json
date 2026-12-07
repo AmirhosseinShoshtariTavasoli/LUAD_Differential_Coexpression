@@ -1,0 +1,131 @@
+{
+  "seed": 8512026,
+  "null_replicates": 200000,
+  "power_replicates": 10000,
+  "n": [
+    40,
+    49,
+    77
+  ],
+  "null_scenarios": [
+    [
+      "gauss_r0_low",
+      0.0,
+      0.0,
+      0.2,
+      "normal",
+      false
+    ],
+    [
+      "gauss_r05_high",
+      0.5,
+      0.5,
+      0.75,
+      "normal",
+      false
+    ],
+    [
+      "gauss_rneg_shift",
+      -0.5,
+      -0.5,
+      0.5,
+      "normal",
+      true
+    ],
+    [
+      "gauss_r08_shift",
+      0.8,
+      0.8,
+      0.5,
+      "normal",
+      true
+    ],
+    [
+      "t5_shift",
+      0.5,
+      0.5,
+      0.5,
+      "t5",
+      true
+    ],
+    [
+      "contaminated_shift",
+      0.5,
+      0.5,
+      0.5,
+      "contaminated",
+      true
+    ],
+    [
+      "asymmetric_tails",
+      0.5,
+      0.5,
+      0.5,
+      "asymmetric",
+      true
+    ]
+  ],
+  "alternative_scenarios": [
+    [
+      "power_small",
+      0.3,
+      0.5,
+      0.5,
+      "normal",
+      true
+    ],
+    [
+      "power_medium",
+      0.1,
+      0.5,
+      0.5,
+      "normal",
+      true
+    ],
+    [
+      "power_large",
+      -0.1,
+      0.5,
+      0.5,
+      "normal",
+      true
+    ],
+    [
+      "power_t5",
+      0.1,
+      0.5,
+      0.5,
+      "t5",
+      true
+    ],
+    [
+      "power_negative",
+      0.5,
+      0.1,
+      0.5,
+      "normal",
+      true
+    ]
+  ],
+  "alphas": [
+    0.05,
+    0.01,
+    0.00025
+  ],
+  "relative_upper_tolerance": [
+    1.2,
+    1.2,
+    1.5
+  ],
+  "primary_gate_cells": 126,
+  "MC_interval_tail": 0.0001984126984126984,
+  "bootstrap_diagnostic_replicates": 250,
+  "bootstrap_draws": 1999,
+  "gate_rule": "PASS only if every primary null cell simultaneous upper MC bound <= tolerance; no automatic replacement; coverage descriptive",
+  "limitations": [
+    "Tolerances are prespecified practical screening margins, not proof of exact nominal type I error or Holm FWER.",
+    "Finite scenarios do not establish calibration for all distributions; no complete 200-edge joint-null simulation.",
+    "Bootstrap is a .05-only diagnostic; no automatic method switch.",
+    "No expression content opened; no holdout access."
+  ]
+}

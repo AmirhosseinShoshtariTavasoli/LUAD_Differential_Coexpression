@@ -1,0 +1,6 @@
+Group,Frozen_Edges,RNA_Agreement,RNA_Opposite,RNA_Unavailable,RNA_Confirmed,RNA_Robust,Historical_And_Primary_Agreement,Protein_Eligible,Protein_Agreement,Protein_Opposite,Protein_Zero,Protein_Unavailable,Cell_Eligible,Shared_Cluster,Shared_Label_Only,Cell_Unavailable,Convergent,Confirmed_Convergent
+ALL_200,200,179,19,2,20,149,143,68,51,17,0,132,197,178,8,3,23,3
+RNA_CONFIRMED_20,20,20,0,0,20,20,17,4,4,0,0,16,20,19,0,0,3,3
+RNA_ROBUST_149,149,149,0,0,20,149,117,46,36,10,0,103,146,140,4,3,23,3
+RNA_HISTORICAL_AND_PRIMARY_143,143,143,0,0,17,117,143,34,25,9,0,109,141,125,6,2,23,3
+PROTEIN_AGREEMENT_51,51,40,10,1,4,36,25,51,51,0,0,0,51,50,0,0,23,3

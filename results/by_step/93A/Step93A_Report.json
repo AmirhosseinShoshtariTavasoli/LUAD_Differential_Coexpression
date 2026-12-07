@@ -1,0 +1,84 @@
+{
+  "status": "COMPLETE_DEVELOPMENT_SIMULATION_REVIEW_REQUIRED",
+  "genes": 120,
+  "blocks": 6,
+  "scenarios": [
+    "NULL",
+    "SHARED_GAUSSIAN",
+    "HETEROGENEOUS",
+    "IMBALANCED",
+    "HEAVY_TAILS",
+    "COHORT_SPECIFIC"
+  ],
+  "scenario_parameters": {
+    "NULL": [
+      60,
+      57,
+      0.0,
+      0.0,
+      false,
+      false
+    ],
+    "SHARED_GAUSSIAN": [
+      60,
+      57,
+      0.4,
+      0.4,
+      false,
+      false
+    ],
+    "HETEROGENEOUS": [
+      60,
+      57,
+      0.4,
+      0.15,
+      false,
+      false
+    ],
+    "IMBALANCED": [
+      80,
+      30,
+      0.4,
+      0.4,
+      false,
+      false
+    ],
+    "HEAVY_TAILS": [
+      60,
+      57,
+      0.4,
+      0.4,
+      true,
+      false
+    ],
+    "COHORT_SPECIFIC": [
+      60,
+      57,
+      0.4,
+      0.4,
+      false,
+      true
+    ]
+  },
+  "replicates_per_scenario": 20,
+  "replicate_rows": 1440,
+  "summary_rows": 72,
+  "methods": 6,
+  "sign_budget": 71,
+  "seed": 9302026,
+  "step92b_archive_sha256": "66dd7047d1b533e0d5aea40a8db35871d416f8a34198db803aa1b1a278c0af9b",
+  "script_sha256": "2c28415bb62553907a710ea022e28f92f9a50431bf0e58d904d1b565f102d13c",
+  "numpy_version": "2.5.5",
+  "networkx_version": "3.7",
+  "runtime_seconds": 6.966290699998353,
+  "primary_cohort_used_for_tuning": false,
+  "holdout_accessed": false,
+  "real_expression_accessed": false,
+  "algorithm_frozen": false,
+  "performance_claim_authorized": false,
+  "output_hashes": {
+    "Step93A_Design.md": "741daf147a7927cefa0c45dfae0eee2d6d6244916f00ef2ae7c670ab25d52bc7",
+    "Step93A_Replicate_Metrics.csv": "ffe88255eefec9f064695a369c99e66e4c874c28f6f815a57cb1f5266d6d027e",
+    "Step93A_Scenario_Summary.csv": "8075723bea33cf1f4864d4ae98feef6d6134f2f881bf5250e8180ee134d33303"
+  }
+}

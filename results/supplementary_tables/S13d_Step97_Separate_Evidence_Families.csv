@@ -1,0 +1,5 @@
+Evidence,Result,Denominator,Interpretation,Source
+GSE40419 global RNA,0.4407109475330764,198 edges; 77 matched pairs,Global rejection under bounded simulation calibration,Step87
+GSE40419 competitive module preservation,29,34 modules,Both density and pattern Holm decisions; conditional gene-label exchangeability,Step90E
+Fresh simulation F1 contrast,-0.007500896712473413,600 non-null simulation replicates; 2 directions,Candidate minus Fisher; no superiority,Step94E
+GSE140343 directional agreement contrast,-0.004704704704704632,9990 frozen records per method; 49 matched pairs,Candidate minus Fisher; descriptive only,Step94E

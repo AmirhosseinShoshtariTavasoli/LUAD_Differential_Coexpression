@@ -1,0 +1,42 @@
+{
+  "Step98_Final_QC_And_Manuscript_Review_Package.zip": {
+    "sha256": "3be87bbc0b46bcdaa4f5f446a81c7307e2d88a31671d34c006e662a67d37e03d",
+    "output_hashes_verified": 12
+  },
+  "Step88_Uncertainty_Review_Package.zip": {
+    "sha256": "d1a83ef7f253f1a749f06344eede0d08ef580207cab37e3133e0e5cc60593f00",
+    "output_hashes_verified": 2
+  },
+  "Step89_Cross_Cohort_Review_Package.zip": {
+    "sha256": "9808022a7a67310eb4f77c7dcd286c1330206b64c1499b9a8bd36da600e08cf9",
+    "output_hashes_verified": 4
+  },
+  "Step90C2_Preservation_Review_Package.zip": {
+    "sha256": "22232b6d8fe678b3c277c8b35e344011f47cb783c6aee2809344b0cdaf1c40a3",
+    "output_hashes_verified": 4
+  },
+  "Step90D_Connectivity_Review_Package.zip": {
+    "sha256": "aa7d65ae34454f1c89d85dcdecf9dc9d91c5d16712d6b03c439b01bc0e185c8e",
+    "output_hashes_verified": 3
+  },
+  "Step91B_Adjusted_Sensitivity_Review_Package.zip": {
+    "sha256": "78a0ebf1b1144b39ea89fe6d34aaa5df2889e92a87d5c95d112256e56bd06df0",
+    "output_hashes_verified": 3
+  },
+  "Step91C_Influence_Review_Package.zip": {
+    "sha256": "67a92781df564fb2a959ce6be25e92bf91419a9e11174333326c5f2069c9eb34",
+    "output_hashes_verified": 3
+  },
+  "Step91D_Alternative_Review_Package.zip": {
+    "sha256": "fac2dc02bb00cb6f3f977965d2be551f873cb4ae7637f922ec24d246d93bbeba",
+    "output_hashes_verified": 3
+  },
+  "Step97_Integrated_Biological_Evidence_Review_Package.zip": {
+    "sha256": "a59d24390ea064d17c3b103251e24dfcdb00dfd9f73489506ac0363106e73faa",
+    "output_hashes_verified": 5
+  },
+  "Step94E_Final_Methodological_Review_Package.zip": {
+    "sha256": "6f2d3c347be883babd307a378f66210f0e451d26c5e9286dc7fae572cf210629",
+    "output_hashes_verified": 5
+  }
+}

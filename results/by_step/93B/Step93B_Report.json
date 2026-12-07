@@ -1,0 +1,105 @@
+{
+  "status": "COMPLETE_EXTENDED_DEVELOPMENT_BENCHMARK_REVIEW_REQUIRED",
+  "genes": 120,
+  "module_sizes": [
+    12,
+    18,
+    24,
+    30,
+    36
+  ],
+  "scenarios": {
+    "UNEQUAL_DENSE": [
+      "dense",
+      60,
+      57,
+      1.0,
+      1.0,
+      0.5,
+      false,
+      false
+    ],
+    "SPARSE_HUB": [
+      "hub",
+      60,
+      57,
+      1.0,
+      1.0,
+      0.5,
+      false,
+      false
+    ],
+    "SPARSE_HETEROGENEOUS": [
+      "hub",
+      60,
+      57,
+      1.0,
+      0.45,
+      0.5,
+      false,
+      false
+    ],
+    "SPARSE_IMBALANCED": [
+      "hub",
+      80,
+      30,
+      1.0,
+      1.0,
+      0.5,
+      false,
+      false
+    ],
+    "SPARSE_HEAVY_TAILS": [
+      "hub",
+      60,
+      57,
+      1.0,
+      1.0,
+      0.5,
+      true,
+      false
+    ],
+    "SPARSE_NUISANCE": [
+      "hub",
+      60,
+      57,
+      1.0,
+      1.0,
+      0.2,
+      false,
+      true
+    ],
+    "SPARSE_NULL": [
+      "hub",
+      60,
+      57,
+      0.0,
+      0.0,
+      0.5,
+      false,
+      false
+    ]
+  },
+  "replicates_per_scenario": 30,
+  "replicate_rows": 3360,
+  "summary_rows": 112,
+  "methods": 8,
+  "sign_budget": 71,
+  "seed": 9312026,
+  "step93a_archive_sha256": "ba5fc9108ca99e2d06c64c4d8c60d2de24151b811ca3c1578acac40253ef1e65",
+  "step93a_script_sha256": "2c28415bb62553907a710ea022e28f92f9a50431bf0e58d904d1b565f102d13c",
+  "script_sha256": "2276a53f3544c7aa6d27e3026528d111c3c543e581415b641e87f5731a49635c",
+  "numpy_version": "2.5.5",
+  "networkx_version": "3.7",
+  "runtime_seconds": 14.635748999997304,
+  "primary_cohort_used_for_tuning": false,
+  "holdout_accessed": false,
+  "real_expression_accessed": false,
+  "algorithm_frozen": false,
+  "performance_claim_authorized": false,
+  "output_hashes": {
+    "Step93B_Design.md": "868e466a838024358f239de45fd8186ec8ae3e7befa81f6405b8f4ba7c51b5e5",
+    "Step93B_Replicate_Metrics.csv": "f3ccdfb09a8605fdbc198317b3e5ab623aceee7f3276d56a6bc539867ca8aaf8",
+    "Step93B_Scenario_Summary.csv": "67bc067cffcd4452547f18fc10e2c429e076b3c74985a0a2c7172312fbe80e81"
+  }
+}

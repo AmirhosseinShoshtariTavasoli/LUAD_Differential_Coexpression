@@ -1,0 +1,12 @@
+Package,Source,Verified,Reported,Status
+M06,Step98_Final_QC_And_Manuscript_Review_Package.zip,12,12,PASS available recorded hashes
+M06,Step88_Uncertainty_Review_Package.zip,2,2,PASS available recorded hashes
+M06,Step89_Cross_Cohort_Review_Package.zip,4,4,PASS available recorded hashes
+M06,Step90C2_Preservation_Review_Package.zip,4,4,PASS available recorded hashes
+M06,Step90D_Connectivity_Review_Package.zip,3,3,PASS available recorded hashes
+M06,Step91B_Adjusted_Sensitivity_Review_Package.zip,3,3,PASS available recorded hashes
+M06,Step91C_Influence_Review_Package.zip,3,3,PASS available recorded hashes
+M06,Step91D_Alternative_Review_Package.zip,3,3,PASS available recorded hashes
+M06,Step97_Integrated_Biological_Evidence_Review_Package.zip,5,5,PASS available recorded hashes
+M06,Step94E_Final_Methodological_Review_Package.zip,5,5,PASS available recorded hashes
+M08,All source payloads,60,60,"PASS matching archive, source member and packaged payload"

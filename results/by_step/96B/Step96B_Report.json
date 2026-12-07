@@ -1,0 +1,30 @@
+{
+  "status": "COMPLETE_DESCRIPTIVE_CELLULAR_PROFILES_REVIEW_REQUIRED",
+  "genes": 153,
+  "clusters": 27,
+  "cell_types": 11,
+  "available_genes": 151,
+  "cluster_records": 4131,
+  "available_cluster_records": 4077,
+  "cell_type_records": 1683,
+  "detected_genes": 150,
+  "available_but_undetected_genes": 1,
+  "detection_threshold_ntpm": 1,
+  "inventory_archive_sha256": "379670d660be67542be48f3364fe1ad1b4c045861b44652481fe960798270b41",
+  "source_hashes": {
+    "rna_single_cell_type_tissue.tsv.zip": "3b84419df94390f2566feb598d69bf70cf879d0c6e49a5819fbec9701685dd9d",
+    "rna_single_cell_cluster_description.tsv.zip": "a468a880ff3db86d954bf3a01395fc9198faef383ae76573bf6c3bfbf76668cc"
+  },
+  "script_sha256": "8fff385e6f6622bca587345694dc46d3222ec231223f4b3c1cc092afb6645240",
+  "numeric_atlas_expression_parsed": true,
+  "correlations_computed": false,
+  "p_values_computed": false,
+  "algorithm_changed": false,
+  "edge_context_computed": false,
+  "output_hashes": {
+    "Step96B_Design.md": "69c7738fe893b4944560653891cdd1b1056488b3a4eb694b7e59305423588b31",
+    "Step96B_Gene_Cell_Type_Profiles.csv": "acc0d7eb34a64469957c24c0694effda4b803d4cb32dac2a979a53b008dd4f72",
+    "Step96B_Gene_Cluster_Profiles.csv": "ed5bf6274d41bc65d5757628e23642920bb4b8b565d189afa4705f9a45f67086",
+    "Step96B_Gene_Summary.csv": "ca59f3c24521627be47f3562234031d2ee3fdf9539d2522c893268029c1fa600"
+  }
+}

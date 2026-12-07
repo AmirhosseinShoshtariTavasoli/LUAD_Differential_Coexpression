@@ -1,0 +1,7 @@
+﻿Dataset,Technology,Matched pairs,Analytical role
+GSE19804,Microarray,60,Discovery; frozen targets
+GSE32863,Microarray,57,Historical replication and method development
+GSE40419,RNA-seq,77,Primary calibrated RNA validation
+GSE140343,RNA-seq,49,Frozen algorithm holdout
+CPTAC-LUAD,TMT proteomics,101,Descriptive protein evaluation
+HPA v23.0,Single-cell reference RNA,—,27 clusters; 11 cell-type labels

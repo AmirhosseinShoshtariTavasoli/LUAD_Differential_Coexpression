@@ -1,0 +1,2 @@
+# Step91C descriptive design
+Post-primary descriptive sensitivity: all 77 paired deletions and fixed 5th/95th percentile clipping by gene and condition on all 77 pairs. No patient permanently excluded. Winsorization changes the estimand; full-family mean withheld if any edge undefined. No calibrated cutoffs or p-values for sensitivities. No new edge decisions, holdout access or Phase13 tuning. Pair indices refer to frozen order; no clinical or expression records exported.

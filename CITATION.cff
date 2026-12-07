@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "Please cite the associated manuscript once published. Author metadata must be confirmed before public release."
+title: "Cross-cohort replication of lung adenocarcinoma differential coexpression networks with protein and cellular-context evidence"
+type: software
+authors:
+  - name: "LUAD study authors (confirm author list before release)"
+version: 0.1.0

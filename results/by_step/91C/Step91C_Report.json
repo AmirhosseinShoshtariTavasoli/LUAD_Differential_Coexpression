@@ -1,0 +1,38 @@
+{
+  "status": "COMPLETE_DESCRIPTIVE_INFLUENCE_REVIEW_REQUIRED",
+  "pairs": 77,
+  "edges": 198,
+  "secondary_family": 200,
+  "full_aligned_mean": 0.4407109475330763,
+  "leave_one_pair_runs": 77,
+  "loo_mean_min": 0.4228555297512468,
+  "loo_mean_max": 0.45734091686276274,
+  "loo_max_absolute_mean_change": 0.01785541778182953,
+  "loo_positive_edges_min": 177,
+  "loo_positive_edges_max": 181,
+  "loo_confirmed20_positive_min": 20,
+  "edges_positive_in_every_loo": 172,
+  "winsor_quantiles": [
+    0.05,
+    0.95
+  ],
+  "winsor_testable": 198,
+  "winsor_undefined": 0,
+  "winsor_aligned_mean": 0.4535278186706315,
+  "winsor_positive": 185,
+  "winsor_confirmed20_positive": 20,
+  "decisions_changed": false,
+  "p_values_computed": false,
+  "holdout_accessed": false,
+  "phase13_tuning_authorized": false,
+  "step91b_archive_sha256": "78a0ebf1b1144b39ea89fe6d34aaa5df2889e92a87d5c95d112256e56bd06df0",
+  "step87_archive_sha256": "071e45b8c2ffd6ba7edd771456d155730e41059f1cc918c00af523ca1ab88bfa",
+  "local_matrix_sha256": "5add28d165eeb0d57e280a7f5d78d40db323ea943d06316da4a2047504b9d8e5",
+  "script_sha256": "f6c38ce603176254e2c33405cf5ec05076456fda34f40aa0e8f579a03aa5517a",
+  "note": "Post-primary descriptive sensitivity: all 77 paired deletions and fixed 5th/95th percentile clipping by gene and condition on all 77 pairs. No patient permanently excluded. Winsorization changes the estimand; full-family mean withheld if any edge undefined. No calibrated cutoffs or p-values for sensitivities. No new edge decisions, holdout access or Phase13 tuning. Pair indices refer to frozen order; no clinical or expression records exported.",
+  "output_hashes": {
+    "Step91C_Leave_One_Pair.csv": "2b9abf4b950b01131c166ae72aef68ad6776627f2592f69af188d98662948e26",
+    "Step91C_Edge_Influence.csv": "0a370c903250e1e6fcf61ecd26d1b959321b83a87acb77405ea04a95f54b0ca6",
+    "Step91C_Design.md": "f01f6035b418874b10ee6bf9948cb4979491ee6da6268aeb472acdce380055d5"
+  }
+}

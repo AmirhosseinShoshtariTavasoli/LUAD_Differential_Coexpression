@@ -1,0 +1,10 @@
+Source,Role,Paired_patients,URL,Access_note
+GSE19804,Historical discovery,60,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE19804,Obtain processed microarray and GPL570 annotation
+GSE32863,Historical replication/development,57,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE32863,57 in Phase 13; historical pairing may differ
+GSE40419,Primary RNA validation,77,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE40nnn/GSE40419/suppl/GSE40419_LC-87_RPKM_expression.txt.gz,Use original archived file hash; log2(RPKM+1)
+GSE140343,Frozen method holdout,49,https://ftp.ncbi.nlm.nih.gov/geo/rnaseq_counts/GSE140nnn/GSE140343_raw_counts_GRCh38.p13_NCBI.tsv.gz,"Uniform counts, frozen gene mapping"
+NCBI GRCh38.p13 annotation,Holdout annotation,,https://ftp.ncbi.nlm.nih.gov/geo/rnaseq_counts/annot/Human.GRCh38.p13.annot.tsv.gz,Match frozen digest
+CPTAC-LUAD PDC000153,Protein context,101,https://linkedomics.org/data_download/CPTAC-LUAD/,Exact gene-level tumor/normal TMT matrices; check terms
+HPA v23,Reference lung cell context,,https://v23.proteinatlas.org/about/download,Version 23; see licence; not disease-specific
+HGNC,Identifier harmonization,,https://www.genenames.org/,Pinned reference snapshot
+NCBI Gene,Identifier harmonization,,https://www.ncbi.nlm.nih.gov/gene/,Pinned records

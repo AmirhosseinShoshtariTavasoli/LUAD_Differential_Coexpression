@@ -1,0 +1,153 @@
+Group,Level,Cell_Type,Context_ID,Frozen_Edges,Eligible_Edges,Shared_Detected_Edges
+ALL_200,CLUSTER,alveolar cells type 1,c-3,200,197,61
+ALL_200,CLUSTER,alveolar cells type 1,c-6,200,197,53
+ALL_200,CLUSTER,alveolar cells type 2,c-0,200,197,55
+ALL_200,CLUSTER,alveolar cells type 2,c-11,200,197,61
+ALL_200,CLUSTER,alveolar cells type 2,c-17,200,197,58
+ALL_200,CLUSTER,alveolar cells type 2,c-8,200,197,53
+ALL_200,CLUSTER,b-cells,c-20,200,197,61
+ALL_200,CLUSTER,ciliated cells,c-23,200,197,105
+ALL_200,CLUSTER,ciliated cells,c-26,200,197,8
+ALL_200,CLUSTER,club cells,c-19,200,197,61
+ALL_200,CLUSTER,endothelial cells,c-18,200,197,105
+ALL_200,CLUSTER,endothelial cells,c-21,200,197,54
+ALL_200,CLUSTER,endothelial cells,c-25,200,197,53
+ALL_200,CLUSTER,endothelial cells,c-5,200,197,71
+ALL_200,CLUSTER,endothelial cells,c-7,200,197,47
+ALL_200,CLUSTER,fibroblasts,c-9,200,197,94
+ALL_200,CLUSTER,granulocytes,c-14,200,197,39
+ALL_200,CLUSTER,macrophages,c-1,200,197,18
+ALL_200,CLUSTER,macrophages,c-12,200,197,11
+ALL_200,CLUSTER,macrophages,c-13,200,197,21
+ALL_200,CLUSTER,macrophages,c-15,200,197,51
+ALL_200,CLUSTER,macrophages,c-2,200,197,11
+ALL_200,CLUSTER,macrophages,c-22,200,197,42
+ALL_200,CLUSTER,macrophages,c-4,200,197,53
+ALL_200,CLUSTER,smooth muscle cells,c-24,200,197,84
+ALL_200,CLUSTER,t-cells,c-10,200,197,46
+ALL_200,CLUSTER,t-cells,c-16,200,197,13
+ALL_200,CELL_TYPE,alveolar cells type 1,alveolar cells type 1,200,197,68
+ALL_200,CELL_TYPE,alveolar cells type 2,alveolar cells type 2,200,197,80
+ALL_200,CELL_TYPE,b-cells,b-cells,200,197,61
+ALL_200,CELL_TYPE,ciliated cells,ciliated cells,200,197,108
+ALL_200,CELL_TYPE,club cells,club cells,200,197,61
+ALL_200,CELL_TYPE,endothelial cells,endothelial cells,200,197,152
+ALL_200,CELL_TYPE,fibroblasts,fibroblasts,200,197,94
+ALL_200,CELL_TYPE,granulocytes,granulocytes,200,197,39
+ALL_200,CELL_TYPE,macrophages,macrophages,200,197,107
+ALL_200,CELL_TYPE,smooth muscle cells,smooth muscle cells,200,197,84
+ALL_200,CELL_TYPE,t-cells,t-cells,200,197,53
+RNA_CONFIRMED_20,CLUSTER,alveolar cells type 1,c-3,20,20,3
+RNA_CONFIRMED_20,CLUSTER,alveolar cells type 1,c-6,20,20,3
+RNA_CONFIRMED_20,CLUSTER,alveolar cells type 2,c-0,20,20,1
+RNA_CONFIRMED_20,CLUSTER,alveolar cells type 2,c-11,20,20,4
+RNA_CONFIRMED_20,CLUSTER,alveolar cells type 2,c-17,20,20,3
+RNA_CONFIRMED_20,CLUSTER,alveolar cells type 2,c-8,20,20,1
+RNA_CONFIRMED_20,CLUSTER,b-cells,c-20,20,20,8
+RNA_CONFIRMED_20,CLUSTER,ciliated cells,c-23,20,20,12
+RNA_CONFIRMED_20,CLUSTER,ciliated cells,c-26,20,20,0
+RNA_CONFIRMED_20,CLUSTER,club cells,c-19,20,20,1
+RNA_CONFIRMED_20,CLUSTER,endothelial cells,c-18,20,20,16
+RNA_CONFIRMED_20,CLUSTER,endothelial cells,c-21,20,20,5
+RNA_CONFIRMED_20,CLUSTER,endothelial cells,c-25,20,20,4
+RNA_CONFIRMED_20,CLUSTER,endothelial cells,c-5,20,20,5
+RNA_CONFIRMED_20,CLUSTER,endothelial cells,c-7,20,20,5
+RNA_CONFIRMED_20,CLUSTER,fibroblasts,c-9,20,20,9
+RNA_CONFIRMED_20,CLUSTER,granulocytes,c-14,20,20,2
+RNA_CONFIRMED_20,CLUSTER,macrophages,c-1,20,20,1
+RNA_CONFIRMED_20,CLUSTER,macrophages,c-12,20,20,3
+RNA_CONFIRMED_20,CLUSTER,macrophages,c-13,20,20,4
+RNA_CONFIRMED_20,CLUSTER,macrophages,c-15,20,20,4
+RNA_CONFIRMED_20,CLUSTER,macrophages,c-2,20,20,2
+RNA_CONFIRMED_20,CLUSTER,macrophages,c-22,20,20,8
+RNA_CONFIRMED_20,CLUSTER,macrophages,c-4,20,20,4
+RNA_CONFIRMED_20,CLUSTER,smooth muscle cells,c-24,20,20,10
+RNA_CONFIRMED_20,CLUSTER,t-cells,c-10,20,20,7
+RNA_CONFIRMED_20,CLUSTER,t-cells,c-16,20,20,2
+RNA_CONFIRMED_20,CELL_TYPE,alveolar cells type 1,alveolar cells type 1,20,20,4
+RNA_CONFIRMED_20,CELL_TYPE,alveolar cells type 2,alveolar cells type 2,20,20,5
+RNA_CONFIRMED_20,CELL_TYPE,b-cells,b-cells,20,20,8
+RNA_CONFIRMED_20,CELL_TYPE,ciliated cells,ciliated cells,20,20,12
+RNA_CONFIRMED_20,CELL_TYPE,club cells,club cells,20,20,1
+RNA_CONFIRMED_20,CELL_TYPE,endothelial cells,endothelial cells,20,20,19
+RNA_CONFIRMED_20,CELL_TYPE,fibroblasts,fibroblasts,20,20,9
+RNA_CONFIRMED_20,CELL_TYPE,granulocytes,granulocytes,20,20,2
+RNA_CONFIRMED_20,CELL_TYPE,macrophages,macrophages,20,20,13
+RNA_CONFIRMED_20,CELL_TYPE,smooth muscle cells,smooth muscle cells,20,20,10
+RNA_CONFIRMED_20,CELL_TYPE,t-cells,t-cells,20,20,8
+RNA_ROBUST_149,CLUSTER,alveolar cells type 1,c-3,149,146,39
+RNA_ROBUST_149,CLUSTER,alveolar cells type 1,c-6,149,146,32
+RNA_ROBUST_149,CLUSTER,alveolar cells type 2,c-0,149,146,35
+RNA_ROBUST_149,CLUSTER,alveolar cells type 2,c-11,149,146,40
+RNA_ROBUST_149,CLUSTER,alveolar cells type 2,c-17,149,146,36
+RNA_ROBUST_149,CLUSTER,alveolar cells type 2,c-8,149,146,31
+RNA_ROBUST_149,CLUSTER,b-cells,c-20,149,146,46
+RNA_ROBUST_149,CLUSTER,ciliated cells,c-23,149,146,77
+RNA_ROBUST_149,CLUSTER,ciliated cells,c-26,149,146,6
+RNA_ROBUST_149,CLUSTER,club cells,c-19,149,146,37
+RNA_ROBUST_149,CLUSTER,endothelial cells,c-18,149,146,95
+RNA_ROBUST_149,CLUSTER,endothelial cells,c-21,149,146,34
+RNA_ROBUST_149,CLUSTER,endothelial cells,c-25,149,146,31
+RNA_ROBUST_149,CLUSTER,endothelial cells,c-5,149,146,49
+RNA_ROBUST_149,CLUSTER,endothelial cells,c-7,149,146,29
+RNA_ROBUST_149,CLUSTER,fibroblasts,c-9,149,146,71
+RNA_ROBUST_149,CLUSTER,granulocytes,c-14,149,146,22
+RNA_ROBUST_149,CLUSTER,macrophages,c-1,149,146,16
+RNA_ROBUST_149,CLUSTER,macrophages,c-12,149,146,10
+RNA_ROBUST_149,CLUSTER,macrophages,c-13,149,146,20
+RNA_ROBUST_149,CLUSTER,macrophages,c-15,149,146,35
+RNA_ROBUST_149,CLUSTER,macrophages,c-2,149,146,11
+RNA_ROBUST_149,CLUSTER,macrophages,c-22,149,146,40
+RNA_ROBUST_149,CLUSTER,macrophages,c-4,149,146,33
+RNA_ROBUST_149,CLUSTER,smooth muscle cells,c-24,149,146,73
+RNA_ROBUST_149,CLUSTER,t-cells,c-10,149,146,39
+RNA_ROBUST_149,CLUSTER,t-cells,c-16,149,146,11
+RNA_ROBUST_149,CELL_TYPE,alveolar cells type 1,alveolar cells type 1,149,146,45
+RNA_ROBUST_149,CELL_TYPE,alveolar cells type 2,alveolar cells type 2,149,146,54
+RNA_ROBUST_149,CELL_TYPE,b-cells,b-cells,149,146,46
+RNA_ROBUST_149,CELL_TYPE,ciliated cells,ciliated cells,149,146,77
+RNA_ROBUST_149,CELL_TYPE,club cells,club cells,149,146,37
+RNA_ROBUST_149,CELL_TYPE,endothelial cells,endothelial cells,149,146,122
+RNA_ROBUST_149,CELL_TYPE,fibroblasts,fibroblasts,149,146,71
+RNA_ROBUST_149,CELL_TYPE,granulocytes,granulocytes,149,146,22
+RNA_ROBUST_149,CELL_TYPE,macrophages,macrophages,149,146,80
+RNA_ROBUST_149,CELL_TYPE,smooth muscle cells,smooth muscle cells,149,146,73
+RNA_ROBUST_149,CELL_TYPE,t-cells,t-cells,149,146,45
+PROTEIN_AGREEMENT_51,CLUSTER,alveolar cells type 1,c-3,51,51,33
+PROTEIN_AGREEMENT_51,CLUSTER,alveolar cells type 1,c-6,51,51,29
+PROTEIN_AGREEMENT_51,CLUSTER,alveolar cells type 2,c-0,51,51,27
+PROTEIN_AGREEMENT_51,CLUSTER,alveolar cells type 2,c-11,51,51,31
+PROTEIN_AGREEMENT_51,CLUSTER,alveolar cells type 2,c-17,51,51,30
+PROTEIN_AGREEMENT_51,CLUSTER,alveolar cells type 2,c-8,51,51,27
+PROTEIN_AGREEMENT_51,CLUSTER,b-cells,c-20,51,51,28
+PROTEIN_AGREEMENT_51,CLUSTER,ciliated cells,c-23,51,51,38
+PROTEIN_AGREEMENT_51,CLUSTER,ciliated cells,c-26,51,51,2
+PROTEIN_AGREEMENT_51,CLUSTER,club cells,c-19,51,51,30
+PROTEIN_AGREEMENT_51,CLUSTER,endothelial cells,c-18,51,51,22
+PROTEIN_AGREEMENT_51,CLUSTER,endothelial cells,c-21,51,51,28
+PROTEIN_AGREEMENT_51,CLUSTER,endothelial cells,c-25,51,51,32
+PROTEIN_AGREEMENT_51,CLUSTER,endothelial cells,c-5,51,51,35
+PROTEIN_AGREEMENT_51,CLUSTER,endothelial cells,c-7,51,51,29
+PROTEIN_AGREEMENT_51,CLUSTER,fibroblasts,c-9,51,51,36
+PROTEIN_AGREEMENT_51,CLUSTER,granulocytes,c-14,51,51,26
+PROTEIN_AGREEMENT_51,CLUSTER,macrophages,c-1,51,51,7
+PROTEIN_AGREEMENT_51,CLUSTER,macrophages,c-12,51,51,5
+PROTEIN_AGREEMENT_51,CLUSTER,macrophages,c-13,51,51,9
+PROTEIN_AGREEMENT_51,CLUSTER,macrophages,c-15,51,51,17
+PROTEIN_AGREEMENT_51,CLUSTER,macrophages,c-2,51,51,6
+PROTEIN_AGREEMENT_51,CLUSTER,macrophages,c-22,51,51,14
+PROTEIN_AGREEMENT_51,CLUSTER,macrophages,c-4,51,51,28
+PROTEIN_AGREEMENT_51,CLUSTER,smooth muscle cells,c-24,51,51,25
+PROTEIN_AGREEMENT_51,CLUSTER,t-cells,c-10,51,51,11
+PROTEIN_AGREEMENT_51,CLUSTER,t-cells,c-16,51,51,3
+PROTEIN_AGREEMENT_51,CELL_TYPE,alveolar cells type 1,alveolar cells type 1,51,51,36
+PROTEIN_AGREEMENT_51,CELL_TYPE,alveolar cells type 2,alveolar cells type 2,51,51,38
+PROTEIN_AGREEMENT_51,CELL_TYPE,b-cells,b-cells,51,51,28
+PROTEIN_AGREEMENT_51,CELL_TYPE,ciliated cells,ciliated cells,51,51,39
+PROTEIN_AGREEMENT_51,CELL_TYPE,club cells,club cells,51,51,30
+PROTEIN_AGREEMENT_51,CELL_TYPE,endothelial cells,endothelial cells,51,51,42
+PROTEIN_AGREEMENT_51,CELL_TYPE,fibroblasts,fibroblasts,51,51,36
+PROTEIN_AGREEMENT_51,CELL_TYPE,granulocytes,granulocytes,51,51,26
+PROTEIN_AGREEMENT_51,CELL_TYPE,macrophages,macrophages,51,51,35
+PROTEIN_AGREEMENT_51,CELL_TYPE,smooth muscle cells,smooth muscle cells,51,51,25
+PROTEIN_AGREEMENT_51,CELL_TYPE,t-cells,t-cells,51,51,11

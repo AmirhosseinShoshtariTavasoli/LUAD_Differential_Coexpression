@@ -1,0 +1,45 @@
+{
+  "status": "PASS_FINAL_DESCRIPTIVE_ROBUSTNESS_AUDIT",
+  "pairs": 77,
+  "edges": 198,
+  "secondary_family": 200,
+  "confirmed_edges": 20,
+  "sensitivity_output_hashes_verified": 12,
+  "covariate_models": 8,
+  "alternative_models": 4,
+  "leave_one_pair_runs": 77,
+  "alternative_edge_records_verified": 792,
+  "positive_in_all_four": 173,
+  "confirmed_positive_in_all_four": 20,
+  "intersection_counts": {
+    "Positive_All_Nonstage_Sensitivities": 167,
+    "Positive_All_Including_Stage_Subsets": 149
+  },
+  "confirmed_intersection_counts": {
+    "Positive_All_Nonstage_Sensitivities": 20,
+    "Positive_All_Including_Stage_Subsets": 20
+  },
+  "loo_mean_range": [
+    0.4228555297512468,
+    0.45734091686276274
+  ],
+  "winsor_mean": 0.4535278186706315,
+  "primary_aligned_mean": 0.4407109475330764,
+  "primary_decision": "REJECT_H0",
+  "step91a_archive_sha256": "cbc5a11d1515eca7a8ecb07f6380082f3d9e261c18414cbbff22176dae70783e",
+  "step91b_archive_sha256": "78a0ebf1b1144b39ea89fe6d34aaa5df2889e92a87d5c95d112256e56bd06df0",
+  "step91c_archive_sha256": "67a92781df564fb2a959ce6be25e92bf91419a9e11174333326c5f2069c9eb34",
+  "step91d_archive_sha256": "fac2dc02bb00cb6f3f977965d2be551f873cb4ae7637f922ec24d246d93bbeba",
+  "step87_archive_sha256": "071e45b8c2ffd6ba7edd771456d155730e41059f1cc918c00af523ca1ab88bfa",
+  "local_matrix_sha256": "5add28d165eeb0d57e280a7f5d78d40db323ea943d06316da4a2047504b9d8e5",
+  "script_sha256": "73d45fc518221dce49c05ecbc1e2c0499ebb72409dbeed068071ac1287accc73",
+  "new_expression_accessed": false,
+  "decisions_changed": false,
+  "holdout_accessed": false,
+  "phase13_tuning_authorized": false,
+  "note": "Archive-only consolidation, not independent recomputation from raw expression. Directional intersections are descriptive; undefined edges fail the intersection, not evidence of opposite direction. No inference from sensitivity models. Residual purity, cellular composition, technical batch and selection bias remain. Holdout stays sealed; no primary-cohort outcomes used to tune Phase13.",
+  "output_hashes": {
+    "Step91E_Integrated_Edge_Robustness.csv": "d1d94f046d08362671fc10acc38467d999c276d59a11362fb4e5d7929430dbe8",
+    "Step91E_Sensitivity_Summary.csv": "f6fbe70cbb995c585264e94a9e3135829bac814bab57b5f7290cdf4bf2801385"
+  }
+}

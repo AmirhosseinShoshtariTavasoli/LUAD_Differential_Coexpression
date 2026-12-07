@@ -1,0 +1,4 @@
+﻿Gene pair,Rank,RNA aligned Δr,Protein aligned Δr,Protein pairs,Shared clusters
+PTGDS–FABP4,110,0.6964,0.0339,101,19
+ENPP2–IL7R,145,0.8266,0.2864,61,18
+RASGRP1–PPP1R14A,170,0.5104,0.0582,40,10

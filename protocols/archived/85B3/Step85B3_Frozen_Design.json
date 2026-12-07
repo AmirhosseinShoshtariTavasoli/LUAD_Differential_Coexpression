@@ -1,0 +1,254 @@
+{
+  "candidate": "FISHER_JACKKNIFE_T",
+  "mode": "SIMULATION_ENVELOPE",
+  "proposed_rule": "Fixed one-sided cutoff at .05/200 (Bonferroni candidate); no Holm p-values, no interpolation",
+  "null_seed": 8532026,
+  "power_seed": 18532026,
+  "family_seed": 28532026,
+  "null_replicates": 300000,
+  "power_replicates": 20000,
+  "family_replicates": 5000,
+  "sizes": [
+    40,
+    49,
+    77
+  ],
+  "nulls": [
+    [
+      "gauss_r0_low",
+      0.0,
+      0.0,
+      0.2,
+      "normal",
+      false
+    ],
+    [
+      "gauss_r05_high",
+      0.5,
+      0.5,
+      0.75,
+      "normal",
+      false
+    ],
+    [
+      "gauss_rneg_shift",
+      -0.5,
+      -0.5,
+      0.5,
+      "normal",
+      true
+    ],
+    [
+      "gauss_r08_shift",
+      0.8,
+      0.8,
+      0.5,
+      "normal",
+      true
+    ],
+    [
+      "t5_shift",
+      0.5,
+      0.5,
+      0.5,
+      "t5",
+      true
+    ],
+    [
+      "contaminated_shift",
+      0.5,
+      0.5,
+      0.5,
+      "contaminated",
+      true
+    ],
+    [
+      "asymmetric_tails",
+      0.5,
+      0.5,
+      0.5,
+      "asymmetric",
+      true
+    ],
+    [
+      "stress_rneg_high",
+      -0.8,
+      -0.8,
+      0.85,
+      "normal",
+      true
+    ],
+    [
+      "stress_t5_low",
+      0.0,
+      0.0,
+      0.15,
+      "t5",
+      true
+    ],
+    [
+      "stress_asymmetric_negative",
+      -0.5,
+      -0.5,
+      0.75,
+      "asymmetric",
+      true
+    ],
+    [
+      "stress_contam_low",
+      0.8,
+      0.8,
+      0.15,
+      "contaminated",
+      true
+    ],
+    [
+      "stress_asymmetric_reverse",
+      0.5,
+      0.5,
+      0.5,
+      "asymmetric_reverse",
+      true
+    ],
+    [
+      "new_independent_radial",
+      0.4,
+      0.4,
+      0.4,
+      "independent_radial",
+      true
+    ],
+    [
+      "new_rare_radial_outliers",
+      -0.35,
+      -0.35,
+      0.65,
+      "rare_radial",
+      true
+    ],
+    [
+      "new_skewed_latents",
+      0.25,
+      0.25,
+      0.6,
+      "skewed_latents",
+      true
+    ],
+    [
+      "new_negative_high_dependence",
+      -0.65,
+      -0.65,
+      0.95,
+      "normal",
+      true
+    ]
+  ],
+  "alternatives": [
+    [
+      "power_small",
+      0.3,
+      0.5,
+      0.5,
+      "normal",
+      true
+    ],
+    [
+      "power_medium",
+      0.1,
+      0.5,
+      0.5,
+      "normal",
+      true
+    ],
+    [
+      "power_large",
+      -0.1,
+      0.5,
+      0.5,
+      "normal",
+      true
+    ],
+    [
+      "power_t5",
+      0.1,
+      0.5,
+      0.5,
+      "t5",
+      true
+    ],
+    [
+      "power_negative",
+      0.5,
+      0.1,
+      0.5,
+      "normal",
+      true
+    ]
+  ],
+  "family_scenarios": [
+    "block_gaussian_null",
+    "block_asymmetric_null",
+    "block_gaussian_mixed"
+  ],
+  "alphas": [
+    0.05,
+    0.01,
+    0.00025
+  ],
+  "cutoffs": [
+    {
+      "N": 40,
+      "Alpha": 0.00025,
+      "Cutoff": 5.602466265415024
+    },
+    {
+      "N": 40,
+      "Alpha": 0.01,
+      "Cutoff": 2.9362061891283964
+    },
+    {
+      "N": 40,
+      "Alpha": 0.05,
+      "Cutoff": 2.0877465587589104
+    },
+    {
+      "N": 49,
+      "Alpha": 0.00025,
+      "Cutoff": 5.376491178139898
+    },
+    {
+      "N": 49,
+      "Alpha": 0.01,
+      "Cutoff": 2.914660338536791
+    },
+    {
+      "N": 49,
+      "Alpha": 0.05,
+      "Cutoff": 2.0951155108205457
+    },
+    {
+      "N": 77,
+      "Alpha": 0.00025,
+      "Cutoff": 4.8055403543250925
+    },
+    {
+      "N": 77,
+      "Alpha": 0.01,
+      "Cutoff": 2.8572181542139474
+    },
+    {
+      "N": 77,
+      "Alpha": 0.05,
+      "Cutoff": 2.100890979212381
+    }
+  ],
+  "MC_tail": 8.417508417508418e-05,
+  "primary_gate": "All primary-threshold marginal and family MC upper bounds at or below nominal alpha; report original tolerance separately",
+  "power_rule": "Descriptive; practical adequacy needs adjudication; do not lower cutoff",
+  "limitations": [
+    "Only finite modeled nulls, not universal type I control. Fixed cutoffs are not p-values.",
+    "Only exact calibrated n values; other n need a prospective plan.",
+    "Family simulations use block-correlated edges, not the actual frozen graph.",
+    "No automatic authorization even if every gate passes. Any amendment requires explicit lock before outcome access."
+  ]
+}

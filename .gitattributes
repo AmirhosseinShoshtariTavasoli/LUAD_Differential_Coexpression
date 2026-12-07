@@ -1,0 +1,6 @@
+# Preserve exact frozen bytes and prevent platform line-ending conversion.
+* -text
+*.zip binary
+*.png binary
+*.tiff binary
+*.docx binary

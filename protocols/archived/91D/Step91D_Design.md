@@ -1,0 +1,2 @@
+# Step91D descriptive design
+Post-primary descriptive 2x2 sensitivity: median or arithmetic mean of the same supported log2(RPKM+1) features, Pearson or average-tie Spearman correlation within each condition. All 77 frozen pairs and 198 eligible edges retained; no transcript selection. Alternative estimands are not confirmatory. Undefined edges remain in denominator; full-network mean withheld if any undefined. No p-values, calibrated thresholds, new significance decisions, holdout access or Phase13 tuning. No raw expression exported.

@@ -1,0 +1,14 @@
+{
+  "records_confirmed": 164,
+  "processing_statements": [
+    "For each gene, the number of reads aligned to it (raw read count) was normalized by RPKM (reads per kilobase per million mapped reads) (Mortazavi et al., Nature Methods, 2008).",
+    "Genome_build: human NCBI genome build 37.1",
+    "Illumina Casava1.8 software used for basecalling.",
+    "RNA sequencing reads were aligned to the NCBI human reference genome assembly (build 37.1) using GSNAP (Wu and Nacu, Bioinformatics, 2010) with allowance for 5% mismatches.",
+    "RNA sequencing reads were also aligned to a cDNA set consisting of 161,250 mRNA sequences obtained from public databases (36,742 RefSeq, 73,671 UCSC, and 161,214 Ensembl) to decrease the false positives and false negatives in variant detection from RNA sequencing data (Ju et al., Nature Genetics, 2011; Ju et al., Genome Researcg, 2012).",
+    "Supplementary_files_format_and_content: The 'LC-87_RPKM_expression.txt' file includes RPKM values for each sample. \"accession\" represents NCBI RefSeq accession number, \"chrom\" represents chromosome number, \"start\" represents the gene's genomic start position, \"end\" represents the gene's genomic end position and \"strand\" represents the gene's trascribed strand."
+  ],
+  "source": "GSE40419 archived GEO GSM metadata",
+  "scale": "RPKM as deposited; log2(RPKM+1) frozen for later processing",
+  "geo_reference": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM993751"
+}

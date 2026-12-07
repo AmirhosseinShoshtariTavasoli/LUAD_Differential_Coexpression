@@ -1,0 +1,21 @@
+Section,Metric,Result,Denominator,Source,Evidence_Class,Interpretation_Limit
+Primary RNA,Global signed mean differential Pearson r,0.4407109475330764,198 mapped edges; 77 matched pairs,"Step87, Step88",FROZEN_CALIBRATED_GLOBAL,T=10.649748; cutoff=2.025647; reject under tested simulation envelope only
+Primary RNA,Descriptive paired bootstrap percentile interval,"[0.359457556711877, 0.5191769235382725]",19987 valid draws of 20000,Step88,DESCRIPTIVE_UNCERTAINTY,No verified 95% population coverage or simultaneous inference
+Primary RNA,Secondary calibrated directional confirmations,20,200 frozen; 198 testable; 178 not confirmed; 2 unavailable,"Step87, Step88",FROZEN_CALIBRATED_SECONDARY,No exact p-values; fixed envelope; low simulated power
+RNA replication,Primary directional agreement,179,198 testable of 200,Step97,DESCRIPTIVE,Not an independent-edge binomial test
+RNA replication,Historical all-variant and primary agreement,143,200 frozen edges,"Step89, Step97",DESCRIPTIVE,Historical variants share patients; not independent replications
+RNA robustness,All sensitivity directions including stage subsets,149,198 testable of 200,Step91E,DESCRIPTIVE,Undefined edges fail intersection; residual confounding remains
+Modules,Density and pattern both reject,29,34 focus modules; Holm across 68 tests,Step90E,COMPETITIVE_PRESERVATION,Conditional gene-label exchangeability; not full NetRep
+Methods,Candidate and Fisher fresh simulation F1,0.090344 vs 0.097845,600 non-null replicate datasets; two signs each,Step94E,BENCHMARK,700 total with null; candidate minus Fisher -0.007501
+Methods,Candidate and Fisher holdout direction agreement,88.3083% vs 88.7788%,"9,990 frozen records per method; 49 pairs",Step94E,DESCRIPTIVE_HOLDOUT,No superiority established; no post-holdout tuning
+Protein,Direction agreement,51,68 testable of 200; 132 unavailable,"Step95C, Step97",DESCRIPTIVE_ORTHOGONAL,75% eligible; 25.5% full family; not protein significance
+Protein,RNA-confirmed subgroup direction agreement,4,4 testable of 20,"Step95C, Step97",DESCRIPTIVE_ORTHOGONAL,4/4 eligible; 16 unmeasured
+Cells,Both endpoints detected in shared reference cluster,178,197 available of 200,"Step96C, Step97",REFERENCE_CONTEXT,nTPM >=1; not within-cell or disease-specific evidence
+Integration,Descriptive convergence,23,200 frozen edges,Step97,POST_ANALYSIS_INTERSECTION,Not a new statistical tier
+Integration,RNA-confirmed descriptive convergence,3,20 confirmed of 200,Step97,POST_ANALYSIS_INTERSECTION,No causal proof
+Legacy DE,Exact and historical provisional replications,591 exact; 49 historical provisional,778 discovery DEGs,Step25 cached via Step82,LEGACY_CACHED,Historical identity remains provisional
+Legacy pathways,Same-direction exact-name significant terms,87,156 discovery terms,Step31 cached via Step82,LEGACY_CACHED,Not proof of distinct biological mechanisms
+Legacy survival,Replicated and prioritized genes,25 replicated; 12 prioritized,91 frozen hubs,Step56 cached via Step82,LEGACY_CACHED,Prior outcome inspection; 30 external deaths; PH issues
+Legacy classification,Internal and external ROC AUC,0.990278 vs 0.996614,25 selected features,Step64 cached via Step82,LEGACY_CACHED,"Retrospective tissue classification; not screening, external cohort previously explored"
+Legacy prognostic model,External combined C-index,0.7308011623080116,30 external deaths,Step72 cached via Step82,LEGACY_CACHED,Incremental interval includes zero; no absolute calibration or clinical utility
+Legacy drugs,Reviewed P1 pairs / preclinical leads,25 pairs; 2 leads,25 P1 pairs; 66 P2 unassessed,Step80 cached via Step82,LEGACY_CACHED,No verified therapeutic efficacy or safety; no treatment recommendation

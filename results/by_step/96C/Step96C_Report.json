@@ -1,0 +1,81 @@
+{
+  "status": "COMPLETE_DESCRIPTIVE_CELLULAR_CONTEXT_REVIEW_REQUIRED",
+  "genes": 153,
+  "edges": 200,
+  "clusters": 27,
+  "cell_types": 11,
+  "summary": [
+    {
+      "Group": "ALL_200",
+      "Frozen_Edges": 200,
+      "Eligible": 197,
+      "Unavailable": 3,
+      "Shared_Cluster": 178,
+      "Shared_Label_Only": 8,
+      "Disjoint_Detected_Labels": 4,
+      "Undetected_Endpoint": 7,
+      "Shared_Cell_Type": 186,
+      "Shared_Cluster_Fraction_All": 0.89,
+      "Shared_Cluster_Fraction_Eligible": 0.9035532994923858
+    },
+    {
+      "Group": "RNA_CONFIRMED_20",
+      "Frozen_Edges": 20,
+      "Eligible": 20,
+      "Unavailable": 0,
+      "Shared_Cluster": 19,
+      "Shared_Label_Only": 0,
+      "Disjoint_Detected_Labels": 1,
+      "Undetected_Endpoint": 0,
+      "Shared_Cell_Type": 19,
+      "Shared_Cluster_Fraction_All": 0.95,
+      "Shared_Cluster_Fraction_Eligible": 0.95
+    },
+    {
+      "Group": "RNA_ROBUST_149",
+      "Frozen_Edges": 149,
+      "Eligible": 146,
+      "Unavailable": 3,
+      "Shared_Cluster": 140,
+      "Shared_Label_Only": 4,
+      "Disjoint_Detected_Labels": 2,
+      "Undetected_Endpoint": 0,
+      "Shared_Cell_Type": 144,
+      "Shared_Cluster_Fraction_All": 0.9395973154362416,
+      "Shared_Cluster_Fraction_Eligible": 0.958904109589041
+    },
+    {
+      "Group": "PROTEIN_AGREEMENT_51",
+      "Frozen_Edges": 51,
+      "Eligible": 51,
+      "Unavailable": 0,
+      "Shared_Cluster": 50,
+      "Shared_Label_Only": 0,
+      "Disjoint_Detected_Labels": 1,
+      "Undetected_Endpoint": 0,
+      "Shared_Cell_Type": 50,
+      "Shared_Cluster_Fraction_All": 0.9803921568627451,
+      "Shared_Cluster_Fraction_Eligible": 0.9803921568627451
+    }
+  ],
+  "context_counts": {
+    "SHARED_DETECTED_CLUSTER": 178,
+    "UNDETECTED_ENDPOINT": 7,
+    "SHARED_LABEL_ONLY": 8,
+    "DISJOINT_DETECTED_LABELS": 4,
+    "UNAVAILABLE_ENDPOINT": 3
+  },
+  "profile_archive_sha256": "6fff7cfbbf73453e33d5ee9b647d2c6d208a7de439d42967d7b6247b6b22352b",
+  "inventory_archive_sha256": "379670d660be67542be48f3364fe1ad1b4c045861b44652481fe960798270b41",
+  "script_sha256": "66764d05419ab7775540b349704ee4665678c563dc264dc94d58b277579b9869",
+  "new_atlas_expression_accessed": false,
+  "correlations_computed": false,
+  "p_values_computed": false,
+  "algorithm_changed": false,
+  "output_hashes": {
+    "Step96C_Cluster_And_Cell_Type_Counts.csv": "243c988520eee30312ef90406e4105f58326934480a1942d15ad7ebd99d01f14",
+    "Step96C_Context_Summary.csv": "1d3641de965e39f8db62d26ac0df131c9609519a3d019bef40c184f2a4f0400c",
+    "Step96C_Design.md": "260bc4ec423a68b370cb4dded730d42183dec8407ce7208737a348a338c9f2f1",
+    "Step96C_Edge_Context.csv": "f7767b02d31bec82e40ecee0302f79d8028c8970a07752f496f55aeb3664a8d5"
+  }
+}

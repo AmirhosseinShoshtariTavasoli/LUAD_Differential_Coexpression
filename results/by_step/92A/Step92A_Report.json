@@ -1,0 +1,57 @@
+{
+  "status": "COMPLETE_DEVELOPMENT_EDGE_PROTOTYPE_REVIEW_REQUIRED",
+  "genes": 1000,
+  "candidate_edges": 499500,
+  "cohorts": {
+    "GSE19804": {
+      "pairs": 60,
+      "edges": 499500,
+      "valid_jackknife_edges": 499500
+    },
+    "GSE32863": {
+      "pairs": 57,
+      "edges": 499500,
+      "valid_jackknife_edges": 499500
+    }
+  },
+  "lambda_prototype": 1.0,
+  "same_nonzero_direction_edges": 283499,
+  "valid_jackknife_both_edges": 499500,
+  "unpenalized_positive_weight_edges": 283499,
+  "prototype_positive_weight_edges": 72988,
+  "prototype_positive_direction_edges": 30615,
+  "prototype_negative_direction_edges": 42373,
+  "source_archive_sha256": "72d8a045fb4ba52437d6ce580dacbb6ee0999e1f6f8332145e3ee50df63b1522",
+  "old_pair_metadata_archive_sha256": "afcfd641bd8742422b21e0e2c0fb56a9c6a9cf8cb736fd701cf41130d686847d",
+  "old_pair_metadata_member_sha256": "fb5befba91875c2137656de23d1ee38227d48d652664d353c02f4613bbb20c1d",
+  "GSE32863_unmatched_patients": {
+    "3023": [
+      "T"
+    ],
+    "3035": [
+      "N"
+    ]
+  },
+  "source_member_hashes": {
+    "Results/Step32C/Step32C_Selected_1000_Genes.csv": "02366dad043a89ef881b77af79361a9c7f78787f0fa354d00596b878883ecf44",
+    "Results/Step32C/Step32C_GSE19804_Patient_Map.csv": "87b3414c4ad324ff98ff209cb8b063e4870deba2079beb55d881f8ea747d570e",
+    "Results/Step32C/Step32C_GSE19804_Normal_1000.csv": "7c66197e693125c030bb13d389766ed7ed538ae058d2211ca3c012840f57c326",
+    "Results/Step32C/Step32C_GSE19804_Tumor_1000.csv": "dd1045788ffb2098b305f6f7318bc23ceed7410c0fdadbed64d986df372e2228",
+    "Results/Step32C/Step32C_GSE32863_Patient_Map.csv": "cb7ba5d1fe8987fc8beaa40d3f9d304aa2c921c872091b62db89a02f3a119c67",
+    "Results/Step32C/Step32C_GSE32863_Normal_1000.csv": "0fa7a49feee741bb04c5fca2d0295e9fcd658adc3b4e51aa4f050b0969e54891",
+    "Results/Step32C/Step32C_GSE32863_Tumor_1000.csv": "0bcd99319cb1b33678e3b6f8ae2a78db9ff8e3bdaa30cc6a77597116206d411f"
+  },
+  "local_scores_sha256": "c5e6b0fd99a5d071f3361ec3008553daf2370e9a19eb1d3341e6e5ab9dff0995",
+  "local_scores_path": "Results\\Step92\\Step92A_Run_20261205T171515_832933Z\\Development_Edge_Scores_LOCAL_ONLY.npz",
+  "script_sha256": "6443f484584ee96f9e5b13d42ec8cc516a8ac59206941091835ca40ae4e80ed3",
+  "numpy_version": "2.5.5",
+  "runtime_seconds": 6.921705000000657,
+  "primary_cohort_used_for_tuning": false,
+  "holdout_accessed": false,
+  "algorithm_frozen": false,
+  "communities_computed": false,
+  "performance_claim_authorized": false,
+  "output_hashes": {
+    "Step92A_Prototype_Design.md": "55d082ec33fd742a58ada0269f7df6cf4a2a4f4006551490848a12c0e0798a8a"
+  }
+}

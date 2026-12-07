@@ -1,0 +1,38 @@
+{
+  "status": "COMPLETE_DESCRIPTIVE_MODULE_CONNECTIVITY_REVIEW_REQUIRED",
+  "genes": 994,
+  "pairs": 77,
+  "modules": 34,
+  "memberships": 3304,
+  "bootstrap_replicates": 20000,
+  "bootstrap_seed": 9012026,
+  "positive_delta": 16,
+  "negative_delta": 18,
+  "zero_delta": 0,
+  "same_nonzero_discovery_direction": 24,
+  "descriptive_interval_counts": {
+    "NEGATIVE": 7,
+    "INCLUDES_ZERO": 15,
+    "POSITIVE": 12
+  },
+  "min_bootstrap_valid_fraction": 0.9517,
+  "p_values_computed": false,
+  "significance_decisions_made": false,
+  "inferential_module_change_calibration_performed": false,
+  "prior_preservation_decisions_changed": false,
+  "prior_edge_decisions_changed": false,
+  "holdout_accessed": false,
+  "phase13_tuning_authorized": false,
+  "expression_values_in_review_archive": false,
+  "local_matrix_sha256": "f1c9a5a823279a9eb411b6d584ef4d2e3dd50c8f89e692b4229bfbf137ca9389",
+  "reference_archive_sha256": "72d8a045fb4ba52437d6ce580dacbb6ee0999e1f6f8332145e3ee50df63b1522",
+  "preservation_archive_sha256": "22232b6d8fe678b3c277c8b35e344011f47cb783c6aee2809344b0cdaf1c40a3",
+  "qc_archive_sha256": "5a389e79d7d24037f76ed70f7e6f41d2fb5bbe6bd12039ffefe47d908ece7a83",
+  "script_sha256": "5bae0c371c3ca494438e08d1ca73b2c5700af9974d7f7417d2c790e1e0ed186b",
+  "note": "Descriptive only; no new confirmatory module-change inference. Bootstrap intervals conditional on valid draws, not validated confidence coverage or multiple-testing control.",
+  "output_hashes": {
+    "Step90D_Analysis_Lock.json": "02774b5726a16099528b661e317ca5d1355751e98abe8f4e82d74c0421d779df",
+    "Step90D_Descriptive_Design.md": "005e88b2f8e0d98ec44ad0d5d89dca9ca85da487962d8bbf9b812a94b2b59034",
+    "Step90D_Module_Connectivity.csv": "5cfa89242e59704d8a6b73f00b61079c30a7f61d10f7e6f19297a5d038a8c428"
+  }
+}

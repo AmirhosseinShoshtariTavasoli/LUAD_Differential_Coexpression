@@ -1,0 +1,175 @@
+{
+  "common_edges": 198,
+  "original_family": 200,
+  "old_all_variants_and_new_agree": 143,
+  "confirmed_edges": 20,
+  "confirmed_old_all_variants_agree": 17,
+  "confirmed_old_raw_pointwise_CI_support": 13,
+  "new_pointwise_intervals_support": 134,
+  "new_pointwise_intervals_oppose": 4,
+  "holdout_accessed": false,
+  "phase13_tuning_authorized": false,
+  "p_values_computed": false,
+  "module_analysis_performed": false,
+  "notes": "Common eligible discovery-selected edge set; descriptive comparisons only. Shared genes induce dependence; no independent-edge p-values. Old GSE32863 variants reuse patients and are not independent replications. Signed effect concordance may reflect frozen direction mix; aligned-magnitude correlations reported separately. Earlier pointwise intervals not multiplicity adjusted. No changes to Step87/88 decisions.",
+  "status": "COMPLETE_CROSS_COHORT_REPLICATION_REVIEW_REQUIRED",
+  "step44_sha256": "882f0b03290995f1c5fe32783a44f195ea6cd216d67b39ab0dfdaa91cbe06eb7",
+  "step87_archive_sha256": "071e45b8c2ffd6ba7edd771456d155730e41059f1cc918c00af523ca1ab88bfa",
+  "step88_archive_sha256": "d1a83ef7f253f1a749f06344eede0d08ef580207cab37e3133e0e5cc60593f00",
+  "script_sha256": "0d34c9e7541a38f45477beb76b6d67c2cdb8207c716b7e1fa88fe86b7d9ba1c3",
+  "cohort_summary": [
+    {
+      "Cohort_Variant": "GSE19804_DISCOVERY",
+      "Common_Edges": 198,
+      "Aligned_Mean": 1.0031509207858775,
+      "Direction_Agrees": 198,
+      "Direction_Opposes": 0,
+      "Direction_Zero": 0,
+      "Agreement_Fraction": 1.0
+    },
+    {
+      "Cohort_Variant": "GSE32863_RAW",
+      "Common_Edges": 198,
+      "Aligned_Mean": 0.28059818687140325,
+      "Direction_Agrees": 164,
+      "Direction_Opposes": 34,
+      "Direction_Zero": 0,
+      "Agreement_Fraction": 0.8282828282828283
+    },
+    {
+      "Cohort_Variant": "GSE32863_BATCH",
+      "Common_Edges": 198,
+      "Aligned_Mean": 0.2888118038827897,
+      "Direction_Agrees": 163,
+      "Direction_Opposes": 35,
+      "Direction_Zero": 0,
+      "Agreement_Fraction": 0.8232323232323232
+    },
+    {
+      "Cohort_Variant": "GSE32863_BATCH_BEADCHIP",
+      "Common_Edges": 198,
+      "Aligned_Mean": 0.29781847436586645,
+      "Direction_Agrees": 165,
+      "Direction_Opposes": 33,
+      "Direction_Zero": 0,
+      "Agreement_Fraction": 0.8333333333333334
+    },
+    {
+      "Cohort_Variant": "GSE40419",
+      "Common_Edges": 198,
+      "Aligned_Mean": 0.4407109475330763,
+      "Direction_Agrees": 179,
+      "Direction_Opposes": 19,
+      "Direction_Zero": 0,
+      "Agreement_Fraction": 0.9040404040404041
+    }
+  ],
+  "pairwise_summary": [
+    {
+      "Cohort_Variant_A": "GSE19804_DISCOVERY",
+      "Cohort_Variant_B": "GSE32863_RAW",
+      "Common_Edges": 198,
+      "Same_Nonzero_Direction": 164,
+      "Pearson_Delta_R": 0.6003572654099009,
+      "Spearman_Delta_R": 0.5605376521122765,
+      "Pearson_Aligned_Delta_R": 0.203702027321027,
+      "Spearman_Aligned_Delta_R": 0.25375686307247663
+    },
+    {
+      "Cohort_Variant_A": "GSE19804_DISCOVERY",
+      "Cohort_Variant_B": "GSE32863_BATCH",
+      "Common_Edges": 198,
+      "Same_Nonzero_Direction": 163,
+      "Pearson_Delta_R": 0.6090803877750381,
+      "Spearman_Delta_R": 0.5686168111747787,
+      "Pearson_Aligned_Delta_R": 0.21169093709463016,
+      "Spearman_Aligned_Delta_R": 0.2611527101744687
+    },
+    {
+      "Cohort_Variant_A": "GSE19804_DISCOVERY",
+      "Cohort_Variant_B": "GSE32863_BATCH_BEADCHIP",
+      "Common_Edges": 198,
+      "Same_Nonzero_Direction": 165,
+      "Pearson_Delta_R": 0.609788882346961,
+      "Spearman_Delta_R": 0.547751061104631,
+      "Pearson_Aligned_Delta_R": 0.1805774858510476,
+      "Spearman_Aligned_Delta_R": 0.23041603958880696
+    },
+    {
+      "Cohort_Variant_A": "GSE19804_DISCOVERY",
+      "Cohort_Variant_B": "GSE40419",
+      "Common_Edges": 198,
+      "Same_Nonzero_Direction": 179,
+      "Pearson_Delta_R": 0.7653205132760703,
+      "Spearman_Delta_R": 0.618633082347594,
+      "Pearson_Aligned_Delta_R": 0.23157283844278315,
+      "Spearman_Aligned_Delta_R": 0.26577820652253736
+    },
+    {
+      "Cohort_Variant_A": "GSE32863_RAW",
+      "Cohort_Variant_B": "GSE32863_BATCH",
+      "Common_Edges": 198,
+      "Same_Nonzero_Direction": 195,
+      "Pearson_Delta_R": 0.9925974180353699,
+      "Spearman_Delta_R": 0.9924634710237853,
+      "Pearson_Aligned_Delta_R": 0.9889969470450696,
+      "Spearman_Aligned_Delta_R": 0.9857184708344058
+    },
+    {
+      "Cohort_Variant_A": "GSE32863_RAW",
+      "Cohort_Variant_B": "GSE32863_BATCH_BEADCHIP",
+      "Common_Edges": 198,
+      "Same_Nonzero_Direction": 181,
+      "Pearson_Delta_R": 0.9551282091933674,
+      "Spearman_Delta_R": 0.946932014324816,
+      "Pearson_Aligned_Delta_R": 0.9328417849368148,
+      "Spearman_Aligned_Delta_R": 0.9266367215248679
+    },
+    {
+      "Cohort_Variant_A": "GSE32863_RAW",
+      "Cohort_Variant_B": "GSE40419",
+      "Common_Edges": 198,
+      "Same_Nonzero_Direction": 157,
+      "Pearson_Delta_R": 0.6052465469383556,
+      "Spearman_Delta_R": 0.5750727178424039,
+      "Pearson_Aligned_Delta_R": 0.3069603061935272,
+      "Spearman_Aligned_Delta_R": 0.33731107467811294
+    },
+    {
+      "Cohort_Variant_A": "GSE32863_BATCH",
+      "Cohort_Variant_B": "GSE32863_BATCH_BEADCHIP",
+      "Common_Edges": 198,
+      "Same_Nonzero_Direction": 180,
+      "Pearson_Delta_R": 0.9624835641502316,
+      "Spearman_Delta_R": 0.9532967096673955,
+      "Pearson_Aligned_Delta_R": 0.9433538433029666,
+      "Spearman_Aligned_Delta_R": 0.9389811694992422
+    },
+    {
+      "Cohort_Variant_A": "GSE32863_BATCH",
+      "Cohort_Variant_B": "GSE40419",
+      "Common_Edges": 198,
+      "Same_Nonzero_Direction": 156,
+      "Pearson_Delta_R": 0.604156477857679,
+      "Spearman_Delta_R": 0.5772447841422156,
+      "Pearson_Aligned_Delta_R": 0.29541693368707456,
+      "Spearman_Aligned_Delta_R": 0.3258400910876486
+    },
+    {
+      "Cohort_Variant_A": "GSE32863_BATCH_BEADCHIP",
+      "Cohort_Variant_B": "GSE40419",
+      "Common_Edges": 198,
+      "Same_Nonzero_Direction": 158,
+      "Pearson_Delta_R": 0.5944934535410958,
+      "Spearman_Delta_R": 0.5559600803587232,
+      "Pearson_Aligned_Delta_R": 0.2742193392942145,
+      "Spearman_Aligned_Delta_R": 0.2968333437685273
+    }
+  ],
+  "output_hashes": {
+    "Step89_All_Edges.csv": "f903ba964996eb300503fe09a1b4a8f90902cb49c0bda2c0f86841123f1079d9",
+    "Step89_Cohort_Summary.csv": "229eb2be8d07fb797b7793f482d429252011ba3c3277ffabf4bf8e71e08befba",
+    "Step89_Confirmed_Edges.csv": "e1e3d6c8f166d2f37dcfaf57e051b418925a88e40999b75f05b5d1e0d154a79b",
+    "Step89_Pairwise_Concordance.csv": "be7f7e208a76d237bfdac437e0c1321954fea0938108822d3851a9035af3bcdb"
+  }
+}

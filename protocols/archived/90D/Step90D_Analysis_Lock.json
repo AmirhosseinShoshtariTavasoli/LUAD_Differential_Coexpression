@@ -1,0 +1,189 @@
+{
+  "utc": "2026-12-05T16:43:51.110633+00:00",
+  "preservation_archive_sha256": "22232b6d8fe678b3c277c8b35e344011f47cb783c6aee2809344b0cdaf1c40a3",
+  "qc_archive_sha256": "5a389e79d7d24037f76ed70f7e6f41d2fb5bbe6bd12039ffefe47d908ece7a83",
+  "local_matrix_sha256": "f1c9a5a823279a9eb411b6d584ef4d2e3dd50c8f89e692b4229bfbf137ca9389",
+  "reference_archive_sha256": "72d8a045fb4ba52437d6ce580dacbb6ee0999e1f6f8332145e3ee50df63b1522",
+  "script_sha256": "5bae0c371c3ca494438e08d1ca73b2c5700af9974d7f7417d2c790e1e0ed186b",
+  "design_sha256": "005e88b2f8e0d98ec44ad0d5d89dca9ca85da487962d8bbf9b812a94b2b59034",
+  "modules": [
+    [
+      "WGCNA_Beta10",
+      "Normal",
+      "black"
+    ],
+    [
+      "WGCNA_Beta10",
+      "Normal",
+      "blue"
+    ],
+    [
+      "WGCNA_Beta10",
+      "Normal",
+      "brown"
+    ],
+    [
+      "WGCNA_Beta10",
+      "Normal",
+      "green"
+    ],
+    [
+      "WGCNA_Beta10",
+      "Normal",
+      "magenta"
+    ],
+    [
+      "WGCNA_Beta10",
+      "Normal",
+      "pink"
+    ],
+    [
+      "WGCNA_Beta10",
+      "Normal",
+      "purple"
+    ],
+    [
+      "WGCNA_Beta10",
+      "Normal",
+      "red"
+    ],
+    [
+      "WGCNA_Beta10",
+      "Normal",
+      "turquoise"
+    ],
+    [
+      "WGCNA_Beta10",
+      "Normal",
+      "yellow"
+    ],
+    [
+      "WGCNA_Beta10",
+      "Tumor",
+      "black"
+    ],
+    [
+      "WGCNA_Beta10",
+      "Tumor",
+      "blue"
+    ],
+    [
+      "WGCNA_Beta10",
+      "Tumor",
+      "brown"
+    ],
+    [
+      "WGCNA_Beta10",
+      "Tumor",
+      "green"
+    ],
+    [
+      "WGCNA_Beta10",
+      "Tumor",
+      "pink"
+    ],
+    [
+      "WGCNA_Beta10",
+      "Tumor",
+      "red"
+    ],
+    [
+      "WGCNA_Beta10",
+      "Tumor",
+      "turquoise"
+    ],
+    [
+      "WGCNA_Beta10",
+      "Tumor",
+      "yellow"
+    ],
+    [
+      "Weighted_Leiden_2pct",
+      "Normal",
+      "1"
+    ],
+    [
+      "Weighted_Leiden_2pct",
+      "Normal",
+      "2"
+    ],
+    [
+      "Weighted_Leiden_2pct",
+      "Normal",
+      "3"
+    ],
+    [
+      "Weighted_Leiden_2pct",
+      "Normal",
+      "4"
+    ],
+    [
+      "Weighted_Leiden_2pct",
+      "Normal",
+      "5"
+    ],
+    [
+      "Weighted_Leiden_2pct",
+      "Normal",
+      "6"
+    ],
+    [
+      "Weighted_Leiden_2pct",
+      "Normal",
+      "7"
+    ],
+    [
+      "Weighted_Leiden_2pct",
+      "Normal",
+      "8"
+    ],
+    [
+      "Weighted_Leiden_2pct",
+      "Tumor",
+      "1"
+    ],
+    [
+      "Weighted_Leiden_2pct",
+      "Tumor",
+      "2"
+    ],
+    [
+      "Weighted_Leiden_2pct",
+      "Tumor",
+      "3"
+    ],
+    [
+      "Weighted_Leiden_2pct",
+      "Tumor",
+      "4"
+    ],
+    [
+      "Weighted_Leiden_2pct",
+      "Tumor",
+      "5"
+    ],
+    [
+      "Weighted_Leiden_2pct",
+      "Tumor",
+      "6"
+    ],
+    [
+      "Weighted_Leiden_2pct",
+      "Tumor",
+      "7"
+    ],
+    [
+      "Weighted_Leiden_2pct",
+      "Tumor",
+      "8"
+    ]
+  ],
+  "bootstrap_replicates": 20000,
+  "seed": 9012026,
+  "min_valid_fraction": 0.95,
+  "mode": "DESCRIPTIVE_ONLY",
+  "holdout_access_authorized": false,
+  "phase13_tuning_authorized": false,
+  "python": "3.12.3",
+  "numpy": "2.5.5"
+}

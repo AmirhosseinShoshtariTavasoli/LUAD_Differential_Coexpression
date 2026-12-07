@@ -1,0 +1,4 @@
+Group,Frozen_Edges,Identity_Eligible,Eligible,Unavailable_Mapping,Insufficient_Pairs,Constant,Eligible_Fraction
+ALL_200,200,70,68,130,2,0,0.34
+RNA_CONFIRMED_20,20,4,4,16,0,0,0.2
+RNA_ROBUST_149,149,48,46,101,2,0,0.3087248322147651

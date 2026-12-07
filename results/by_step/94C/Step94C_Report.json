@@ -1,0 +1,27 @@
+{
+  "status": "COMPLETE_FRESH_SIMULATION_REVIEW_REQUIRED",
+  "freeze_sha256": "342f4dde7c6d595e491f59b335d16e0efe566761b6c69dc67dc1ad42ccba6ad9",
+  "replicates": 700,
+  "rows": 14000,
+  "seed": 9403026,
+  "algorithm_frozen": true,
+  "holdout_accessed": false,
+  "primary_cohort_used_for_tuning": false,
+  "real_expression_accessed": false,
+  "performance_claim_authorized": false,
+  "code_hashes": {
+    "Step92A_Develop_Reproducibility_Edge_Scores_v2.py": "6443f484584ee96f9e5b13d42ec8cc516a8ac59206941091835ca40ae4e80ed3",
+    "Step92B_Construct_Reproducibility_Communities.py": "8dc43033774dc20bbb1a7d953fc1c4fd09850e79688f45e0225eef897510940c",
+    "Step93A_Benchmark_Paired_Simulations.py": "2c28415bb62553907a710ea022e28f92f9a50431bf0e58d904d1b565f102d13c",
+    "Step93D2_Benchmark_DGCA_Package.py": "c47eb6b534beb2b7d4e24c1b6bb0fe7687ec079b6691cd4420aefab205399cb0",
+    "Step93B_Benchmark_Extended_Topologies.py": "2276a53f3544c7aa6d27e3026528d111c3c543e581415b641e87f5731a49635c",
+    "Step93C_Fisher_Benchmark_And_Package_Preflight.py": "a36a41dfeaa68e5ce8c1581d5fe1436924173e553856a57396f2d131d5ab6b23",
+    "Step94A_Ablation_And_Density_Sensitivity.py": "195cb469f3e95756c4e35cd473a8fc504a842d0793f93086851d0fc3d2228626",
+    "Step94B_Freeze_Algorithm_And_Evaluation.py": "5570deeeca04185867b31c3cc6866e1bcd89c0e138a69e54a905f9388b76f9a0"
+  },
+  "output_hashes": {
+    "Step94C_Paired_Contrasts.csv": "3ff2b93334fab413b74ce9d486cbc1520acf9184253727721866d6edfd43dd04",
+    "Step94C_Replicate_Metrics.csv": "03d5a258b7756784c4111bbb11a5b9820edbe24155b48f1421fca017c639ee71",
+    "Step94C_Scenario_Summary.csv": "bff5929b3a11fcb78590d5b7bbe6336661a55bdad01bab20853db4f65f7703ec"
+  }
+}

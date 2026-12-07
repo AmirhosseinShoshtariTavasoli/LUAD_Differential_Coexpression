@@ -1,0 +1,8 @@
+Covariate,Available,Missing,Total,Completeness
+Age,77,0,77,1.0
+Sex,77,0,77,1.0
+Smoking_Original,74,3,77,0.961038961038961
+Tumor_Stage,75,2,77,0.974025974025974
+Tumor_Purity,0,77,77,0.0
+Cell_Type_Composition,0,77,77,0.0
+Technical_Batch,0,77,77,0.0

@@ -1,0 +1,64 @@
+{
+  "status": "COMPLETE_DESCRIPTIVE_PROTEIN_EVALUATION_REVIEW_REQUIRED",
+  "pairs": 101,
+  "genes": 153,
+  "frozen_edges": 200,
+  "eligible_edges": 68,
+  "summary": [
+    {
+      "Group": "ALL_200",
+      "Frozen_Edges": 200,
+      "Eligible": 68,
+      "Unavailable": 132,
+      "Agreement": 51,
+      "Opposite": 17,
+      "Zero": 0,
+      "Agreement_All": 0.255,
+      "Agreement_Eligible": 0.75,
+      "Mean_Aligned_Delta": 0.15181154873197394
+    },
+    {
+      "Group": "RNA_CONFIRMED_20",
+      "Frozen_Edges": 20,
+      "Eligible": 4,
+      "Unavailable": 16,
+      "Agreement": 4,
+      "Opposite": 0,
+      "Zero": 0,
+      "Agreement_All": 0.2,
+      "Agreement_Eligible": 1.0,
+      "Mean_Aligned_Delta": 0.17247356282054477
+    },
+    {
+      "Group": "RNA_ROBUST_149",
+      "Frozen_Edges": 149,
+      "Eligible": 46,
+      "Unavailable": 103,
+      "Agreement": 36,
+      "Opposite": 10,
+      "Zero": 0,
+      "Agreement_All": 0.24161073825503357,
+      "Agreement_Eligible": 0.782608695652174,
+      "Mean_Aligned_Delta": 0.17743904629838023
+    }
+  ],
+  "qc_archive_sha256": "2ff2b08abced9e3daa7727580e651af80a812af79fb4e46fd19950262e4b8b8d",
+  "mapping_archive_sha256": "b2a914cd1ed0b4bfa7460b3ff5abe4197acaa143a58067bdc992848adef1c363",
+  "local_matrix_sha256": "e4a860cc215189358794334c9ce4f20b978b763532f206eec4cec423fb6a110d",
+  "source_hashes": {
+    "CLINICAL": "d466101694386bfbc9469ba9047b9c3bee36aafd7ef277fb27ddbec3c4f3c231",
+    "TUMOR": "7421b378af92b91c98bc7693136cff282880c3ae09ef2617b62ede9b515f9798",
+    "NORMAL": "14215d095a0105aa59440bca2ef5d165330c59e2c6d6aca2748407b0fd80d5e9"
+  },
+  "script_sha256": "125ba761bd37d1f41f01a40bed42311eea16a13c4f77b5214a8570990be92046",
+  "protein_correlations_computed": true,
+  "p_values_computed": false,
+  "algorithm_changed": false,
+  "expression_values_exported": false,
+  "output_hashes": {
+    "Step95C_Design.md": "f164c7ee1755594a63fb315972c349109d46d5c114f0230320585e3fe4840746",
+    "Step95C_Protein_Edge_Results.csv": "d34a9c709b4a5da78a743524d56a9bb793dd43cfc47bfe23fe7ae2d4d15dffb1",
+    "Step95C_Protein_Summary.csv": "3ff38f7e20b9bbabd288753fa886aee93b280d9497f297f041e150a20c476fb7",
+    "Step95C_RNA_Confirmed_Edges.csv": "0620bd1d970b6b92d8c4f61cba14635a919f7b001d316607044df54cefa30b95"
+  }
+}

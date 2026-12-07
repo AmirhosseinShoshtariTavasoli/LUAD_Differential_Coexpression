@@ -1,0 +1,222 @@
+{
+  "n": 77,
+  "edges": 198,
+  "genes": 152,
+  "fit_reps": 5000,
+  "validation_reps": 12000,
+  "power_reps": 6000,
+  "seeds": [
+    85442026,
+    185442026,
+    285442026
+  ],
+  "fit_scenarios": [
+    "null_independent",
+    "null_graph_dependence",
+    "null_t5",
+    "null_asymmetric_radial",
+    "null_cancel_gauss",
+    "null_cancel_t5",
+    "null_cancel_skew",
+    "null_negative"
+  ],
+  "validation_scenarios": [
+    "null_independent",
+    "null_graph_dependence",
+    "null_t5",
+    "null_asymmetric_radial",
+    "null_cancel_gauss",
+    "null_cancel_t5",
+    "null_cancel_skew",
+    "null_negative",
+    "new_null_rare_outliers",
+    "new_null_cancel_asymmetric",
+    "new_null_cancel_reverse_skew",
+    "new_null_negative_t5",
+    "new_null_high_dependence",
+    "new_null_negative_radial"
+  ],
+  "power_scenarios": [
+    "gaussian_A0025",
+    "gaussian_A005",
+    "gaussian_A010",
+    "heavy_tail_A010",
+    "asymmetric_A010",
+    "heterogeneous_A005"
+  ],
+  "fit_quantile": 0.975,
+  "alpha": 0.05,
+  "power_targets": {
+    "gaussian_A010": 0.8,
+    "heavy_tail_A010": 0.5
+  },
+  "cutoff_rule": "max(native t .95, each fit empirical .975 quantile higher); no validation refit",
+  "mapping_sha256": "f275a46ae26681fdadf833f7d3d3338d79db9106bb9a21705a3f73bf50415510",
+  "inventory_sha256": "2feaaabfce7e72ac305e024735144554dbaaddf87934fa61ceda018d5b06a1f0",
+  "original_graph_sha256": "882f0b03290995f1c5fe32783a44f195ea6cd216d67b39ab0dfdaa91cbe06eb7",
+  "reduced_graph_sha256": "fa21253597ec1a6ed3ea93aa1333f6faa00a099d463c56dcceb8d94a759a1364",
+  "feature_map_sha256": "72f33211679663a95b3cf74f2be20fcead123e845c32e50fb6c2699d658cc8df",
+  "amendment_sha256": "a4c1301e91cb89d07f0b1ee06a210d02431339e172ae32bf13ade93645fae91f",
+  "models": {
+    "null_independent": {
+      "true_A": 0,
+      "distribution": "normal",
+      "latent_correlation": 0.2,
+      "rms_edge_difference": 0.0,
+      "normal_cholesky_sha256": "98a0c5eaeb3a83190724ceda3c21b10d7188569224195c7d2eed2d679a911c9a",
+      "tumor_cholesky_sha256": "98a0c5eaeb3a83190724ceda3c21b10d7188569224195c7d2eed2d679a911c9a"
+    },
+    "null_graph_dependence": {
+      "true_A": 0,
+      "distribution": "normal",
+      "latent_correlation": 0.75,
+      "rms_edge_difference": 0.0,
+      "normal_cholesky_sha256": "c32cdf761290dffbeef73dd8c17f10f0b86295027d728330798c62dc00abc2f5",
+      "tumor_cholesky_sha256": "c32cdf761290dffbeef73dd8c17f10f0b86295027d728330798c62dc00abc2f5"
+    },
+    "null_t5": {
+      "true_A": 0,
+      "distribution": "t5",
+      "latent_correlation": 0.5,
+      "rms_edge_difference": 0.0,
+      "normal_cholesky_sha256": "c32cdf761290dffbeef73dd8c17f10f0b86295027d728330798c62dc00abc2f5",
+      "tumor_cholesky_sha256": "c32cdf761290dffbeef73dd8c17f10f0b86295027d728330798c62dc00abc2f5"
+    },
+    "null_asymmetric_radial": {
+      "true_A": 0,
+      "distribution": "asymmetric",
+      "latent_correlation": 0.5,
+      "rms_edge_difference": 0.0,
+      "normal_cholesky_sha256": "c32cdf761290dffbeef73dd8c17f10f0b86295027d728330798c62dc00abc2f5",
+      "tumor_cholesky_sha256": "c32cdf761290dffbeef73dd8c17f10f0b86295027d728330798c62dc00abc2f5"
+    },
+    "null_cancel_gauss": {
+      "true_A": 0,
+      "distribution": "normal",
+      "latent_correlation": 0.4,
+      "rms_edge_difference": 0.8580371848591385,
+      "normal_cholesky_sha256": "ab68c2df9573f28a3744f3e6231f829db66336a733cd4e927d34abb6b136780f",
+      "tumor_cholesky_sha256": "6498f729c6de76f68a7a80b817e3eb353d6198af768932adbdca3a90ed1467e3"
+    },
+    "null_cancel_t5": {
+      "true_A": 0,
+      "distribution": "t5",
+      "latent_correlation": 0.5,
+      "rms_edge_difference": 0.8580371848591385,
+      "normal_cholesky_sha256": "ab68c2df9573f28a3744f3e6231f829db66336a733cd4e927d34abb6b136780f",
+      "tumor_cholesky_sha256": "6498f729c6de76f68a7a80b817e3eb353d6198af768932adbdca3a90ed1467e3"
+    },
+    "null_cancel_skew": {
+      "true_A": 0,
+      "distribution": "skew",
+      "latent_correlation": 0.7,
+      "rms_edge_difference": 0.8580371848591385,
+      "normal_cholesky_sha256": "ab68c2df9573f28a3744f3e6231f829db66336a733cd4e927d34abb6b136780f",
+      "tumor_cholesky_sha256": "6498f729c6de76f68a7a80b817e3eb353d6198af768932adbdca3a90ed1467e3"
+    },
+    "null_negative": {
+      "true_A": -0.025,
+      "distribution": "normal",
+      "latent_correlation": 0.5,
+      "rms_edge_difference": 0.02568535320955417,
+      "normal_cholesky_sha256": "98a0c5eaeb3a83190724ceda3c21b10d7188569224195c7d2eed2d679a911c9a",
+      "tumor_cholesky_sha256": "57a8e29062caee28e76e4777777b8a021ba92702d179d9eb7a98a96f5eb5d900"
+    },
+    "new_null_rare_outliers": {
+      "true_A": 0,
+      "distribution": "rare",
+      "latent_correlation": 0.65,
+      "rms_edge_difference": 0.0,
+      "normal_cholesky_sha256": "c32cdf761290dffbeef73dd8c17f10f0b86295027d728330798c62dc00abc2f5",
+      "tumor_cholesky_sha256": "c32cdf761290dffbeef73dd8c17f10f0b86295027d728330798c62dc00abc2f5"
+    },
+    "new_null_cancel_asymmetric": {
+      "true_A": 0,
+      "distribution": "asymmetric",
+      "latent_correlation": 0.2,
+      "rms_edge_difference": 0.8580371848591385,
+      "normal_cholesky_sha256": "6498f729c6de76f68a7a80b817e3eb353d6198af768932adbdca3a90ed1467e3",
+      "tumor_cholesky_sha256": "ab68c2df9573f28a3744f3e6231f829db66336a733cd4e927d34abb6b136780f"
+    },
+    "new_null_cancel_reverse_skew": {
+      "true_A": 0,
+      "distribution": "skew",
+      "latent_correlation": 0.85,
+      "rms_edge_difference": 0.8580371848591385,
+      "normal_cholesky_sha256": "6498f729c6de76f68a7a80b817e3eb353d6198af768932adbdca3a90ed1467e3",
+      "tumor_cholesky_sha256": "ab68c2df9573f28a3744f3e6231f829db66336a733cd4e927d34abb6b136780f"
+    },
+    "new_null_negative_t5": {
+      "true_A": -0.025,
+      "distribution": "t5",
+      "latent_correlation": 0.4,
+      "rms_edge_difference": 0.040775817478211455,
+      "normal_cholesky_sha256": "ab68c2df9573f28a3744f3e6231f829db66336a733cd4e927d34abb6b136780f",
+      "tumor_cholesky_sha256": "e475b8904d58c3b25dff5efcb46e6a2860ce4c2ba5f110159f9e8b681efad740"
+    },
+    "new_null_high_dependence": {
+      "true_A": 0,
+      "distribution": "normal",
+      "latent_correlation": 0.95,
+      "rms_edge_difference": 0.0,
+      "normal_cholesky_sha256": "cc2e22c4be1e251b7996e467d931242b4ff59f01a41098346aa736329f7c76b4",
+      "tumor_cholesky_sha256": "cc2e22c4be1e251b7996e467d931242b4ff59f01a41098346aa736329f7c76b4"
+    },
+    "new_null_negative_radial": {
+      "true_A": -0.01,
+      "distribution": "independent_radial",
+      "latent_correlation": 0.7,
+      "rms_edge_difference": 0.016111255475491987,
+      "normal_cholesky_sha256": "6498f729c6de76f68a7a80b817e3eb353d6198af768932adbdca3a90ed1467e3",
+      "tumor_cholesky_sha256": "ba5d0f7c8fdb21de6354f22927c4f9d7f22b0b2dc5edde8f0a4344a39474783c"
+    },
+    "gaussian_A0025": {
+      "true_A": 0.025,
+      "distribution": "normal",
+      "latent_correlation": 0.5,
+      "rms_edge_difference": 0.025649604989533715,
+      "normal_cholesky_sha256": "98a0c5eaeb3a83190724ceda3c21b10d7188569224195c7d2eed2d679a911c9a",
+      "tumor_cholesky_sha256": "6f27f202d5233d7cf372afdef3e1e398b7bc683e0b1880e0b4e71041379f2ab3"
+    },
+    "gaussian_A005": {
+      "true_A": 0.05,
+      "distribution": "normal",
+      "latent_correlation": 0.5,
+      "rms_edge_difference": 0.05129920997906743,
+      "normal_cholesky_sha256": "98a0c5eaeb3a83190724ceda3c21b10d7188569224195c7d2eed2d679a911c9a",
+      "tumor_cholesky_sha256": "461379a1e330127f0a4c697cf7dad3ee31cab82e51ad74c75d13f4d2d8c7d274"
+    },
+    "gaussian_A010": {
+      "true_A": 0.1,
+      "distribution": "normal",
+      "latent_correlation": 0.5,
+      "rms_edge_difference": 0.10259841995813486,
+      "normal_cholesky_sha256": "98a0c5eaeb3a83190724ceda3c21b10d7188569224195c7d2eed2d679a911c9a",
+      "tumor_cholesky_sha256": "ba9ff8109564eb56d9976ad4f2c5fa3a67524bfa2239de8252499f429474d06a"
+    },
+    "heavy_tail_A010": {
+      "true_A": 0.1,
+      "distribution": "t5",
+      "latent_correlation": 0.5,
+      "rms_edge_difference": 0.10259841995813489,
+      "normal_cholesky_sha256": "c32cdf761290dffbeef73dd8c17f10f0b86295027d728330798c62dc00abc2f5",
+      "tumor_cholesky_sha256": "3a9115c4ceba2528cbd6c4b12d4b218c4e0c58f901668d9bef1c728156c75784"
+    },
+    "asymmetric_A010": {
+      "true_A": 0.1,
+      "distribution": "asymmetric",
+      "latent_correlation": 0.5,
+      "rms_edge_difference": 0.15988608786440042,
+      "normal_cholesky_sha256": "ab68c2df9573f28a3744f3e6231f829db66336a733cd4e927d34abb6b136780f",
+      "tumor_cholesky_sha256": "95cfe5adf0a559ba81528ace55e767528700b85772b0be2d646791371d6597cd"
+    },
+    "heterogeneous_A005": {
+      "true_A": 0.05,
+      "distribution": "normal",
+      "latent_correlation": 0.5,
+      "rms_edge_difference": 0.8168121099104965,
+      "normal_cholesky_sha256": "ab68c2df9573f28a3744f3e6231f829db66336a733cd4e927d34abb6b136780f",
+      "tumor_cholesky_sha256": "ef888d0212bd2ac67e32dedd409ffd13ef72bf1494c672cd9c2d10d124f9a696"
+    }
+  }
+}

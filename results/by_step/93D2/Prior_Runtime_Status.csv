@@ -1,0 +1,16 @@
+"Stage","Status","Detail","Seconds"
+"DGCA","PASS","1.0.3",0
+"MetaDCN","PASS","0.0.1",0
+"genefilter","PASS","1.96.0",0
+"igraph","PASS","2.3.4",0
+"snow","PASS","0.4.4",0
+"snowfall","PASS","1.84.6.3",0
+"DGCA_COHORT_1","PASS","class: data.frame",0.29
+"DGCA_COHORT_2","PASS","class: data.frame",0.0600000000000001
+"igraph_Legacy_Argument","ERROR","`name` must be a single string, not `TRUE`.",0.0499999999999998
+"igraph_Explicit_Name_Argument","PASS","class: igraph",0
+"MetaDCN_GeneNet","PASS","class: list",3.59
+"MetaDCN_Permutation_Diversity_Check","PASS","class: integer",0.00999999999999979
+"MetaDCN_Permutation_Independence","WARNING","Repeated adjacency outputs; do not interpret native FDR",0
+"MetaDCN_SearchBM","SKIPPED","Original runtime failure; no package patch attempted",0
+"MetaDCN_Assembly","SKIPPED","Native permutation FDR not validated; no module benchmark",0

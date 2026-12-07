@@ -1,0 +1,35 @@
+{
+  "status": "REVIEW_CALIBRATION_GATE_NOT_PASSED",
+  "summary": {
+    "primary_null_cells": 126,
+    "gate_counts": {
+      "PASS": 24,
+      "FAIL": 86,
+      "INDETERMINATE": 16
+    },
+    "null_scenario_size_combinations": 21,
+    "null_replicates_per_combination": 200000,
+    "alternative_scenario_size_combinations": 15,
+    "bootstrap_diagnostic_rows": 6,
+    "expression_content_accessed": false,
+    "holdout_accessed": false,
+    "expression_parsing_authorized": false
+  },
+  "protocol_sha256": "68f7ec77864637598d703a308061baddce01578da655877267acd0ea05d53e42",
+  "step84D_report_sha256": "d2c97aa67fcd1abbdc39112809e2ae4a57fb3e133af56097d853e7f339a71a23",
+  "step85A_report_sha256": "f0beb7d59ea11dbc9df0191ac586a21c92af7b9ce219400bd99387a3cc1f8022",
+  "sealed_compressed_sha256": "5a9282117c1566f231074a1b285bf113793d38d26c38336eb05131e598bedecc",
+  "script_sha256": "a2e678a5bac0d7f4f9edf37aa51af97550fec7120c560cbfbcdab69c2cde5ebf",
+  "environment": {
+    "python": "3.12.3 (tags/v3.12.3:f6650f9, Apr  9 2024, 14:05:25) [MSC v.1938 64 bit (AMD64)]",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1"
+  },
+  "output_hashes": {
+    "Step85B_Bootstrap_Diagnostic.csv": "af15a4975662c5919142a3eac53c322b1e1c5dfd241bcb43af0465e0dd9d425d",
+    "Step85B_Estimator_Summary.csv": "0aeed72cfe65873828e3d5abede8b7985cad4d08edca6697689dab6d4d5686f9",
+    "Step85B_Null_Calibration.csv": "85b73cd226aee7adde9cdf19b98de2c47ff67f2eab1554b63ca90d144ec73867",
+    "Step85B_Power.csv": "cb50dd1ffd1afa096b4a837e6529a4eaa70d92d3eb04ec61f655f8b1bd997df4",
+    "Step85B_Simulation_Design.json": "5f2ae4e392488f473e11684137d16418c9e8506f682ea760a4bd9fcb468e5dd7"
+  }
+}

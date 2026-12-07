@@ -1,0 +1,32 @@
+{
+  "status": "COMPLETE_FROZEN_EDGE_INFERENCE_REVIEW_REQUIRED",
+  "cohort": "GSE40419",
+  "pairs": 77,
+  "genes": 152,
+  "primary_edges": 198,
+  "secondary_family": 200,
+  "global_aligned_mean": 0.4407109475330764,
+  "global_paired_jackknife_SE": 0.041382289524869234,
+  "global_T": 10.649747817075836,
+  "global_cutoff": 2.0256474173366197,
+  "global_decision": "REJECT_H0",
+  "secondary_cutoff": 4.8055403543250925,
+  "secondary_confirmed": 20,
+  "secondary_not_confirmed": 178,
+  "secondary_untestable_mapping": 2,
+  "secondary_untestable_statistic": 0,
+  "positive_aligned_edges": 179,
+  "zero_aligned_edges": 0,
+  "negative_aligned_edges": 19,
+  "p_values_computed": false,
+  "module_analysis_performed": false,
+  "holdout_accessed": false,
+  "phase13_tuning_with_primary_results_authorized": false,
+  "input_lock_archive_sha256": "fd0728def2171a38f8f0def7a1d2ad0aa8ecc647b5b0f041f78ed2e16a2e31ae",
+  "input_lock_report_sha256": "e3e36854276d4467538455d02195950c927c8cad82beb4fef82b32c507caed1f",
+  "local_matrix_sha256": "5add28d165eeb0d57e280a7f5d78d40db323ea943d06316da4a2047504b9d8e5",
+  "script_sha256": "31b282366d9a1a8e14207862b56a571873d0ef058c45746af58f4257bc6ccd43",
+  "output_hashes": {
+    "Step87_Frozen_Edge_Results.csv": "e934450e1d1b572c09549dd5bf878e1ccd62da2a9a7d17feed85e6fd0b56364b"
+  }
+}

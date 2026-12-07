@@ -1,0 +1,241 @@
+{
+  "n": 77,
+  "fit_reps": 5000,
+  "validation_reps": 12000,
+  "power_reps": 6000,
+  "fit_seed": 8542026,
+  "validation_seed": 18542026,
+  "power_seed": 28542026,
+  "fit_scenarios": [
+    "null_independent",
+    "null_graph_dependence",
+    "null_t5",
+    "null_asymmetric_radial",
+    "null_cancel_gauss",
+    "null_cancel_t5",
+    "null_cancel_skew",
+    "null_negative"
+  ],
+  "validation_scenarios": [
+    "null_independent",
+    "null_graph_dependence",
+    "null_t5",
+    "null_asymmetric_radial",
+    "null_cancel_gauss",
+    "null_cancel_t5",
+    "null_cancel_skew",
+    "null_negative",
+    "new_null_rare_outliers",
+    "new_null_cancel_asymmetric",
+    "new_null_cancel_reverse_skew",
+    "new_null_negative_t5",
+    "new_null_high_dependence",
+    "new_null_negative_radial"
+  ],
+  "power_scenarios": [
+    "gaussian_A0025",
+    "gaussian_A005",
+    "gaussian_A010",
+    "heavy_tail_A010",
+    "asymmetric_A010",
+    "heterogeneous_A005"
+  ],
+  "edge_sha256": "882f0b03290995f1c5fe32783a44f195ea6cd216d67b39ab0dfdaa91cbe06eb7",
+  "fit_quantile": 0.975,
+  "cutoff_rule": "Max of native one-sided t cutoff and each fit-null empirical 97.5th percentile (higher); never refit on independent validation",
+  "nominal_alpha": 0.05,
+  "validation_tail": 0.0017857142857142859,
+  "power_targets": {
+    "gaussian_A010": 0.8,
+    "heavy_tail_A010": 0.5
+  },
+  "power_rule": "Simultaneous lower Monte Carlo bound >= engineering target for each named scenario; descriptive other power",
+  "limitations": [
+    "Finite synthetic models only; no general p-value or universal type I guarantee",
+    "Population target is signed mean raw Pearson difference; not fraction of replicated edges",
+    "n=77 and exact full graph only; no partial coverage or interpolation",
+    "No automatic expression access even after gate pass"
+  ],
+  "models": {
+    "null_independent": {
+      "paired_latent_correlation": 0.2,
+      "distribution": "normal",
+      "shift": false,
+      "true_A": 0,
+      "rms_edge_difference": 0.0,
+      "normal_cholesky_sha256": "83c7c1377d6214c9e6b2231f10c7d6923f76d87795d8bba6868f6aad144271c6",
+      "tumor_cholesky_sha256": "83c7c1377d6214c9e6b2231f10c7d6923f76d87795d8bba6868f6aad144271c6"
+    },
+    "null_graph_dependence": {
+      "paired_latent_correlation": 0.75,
+      "distribution": "normal",
+      "shift": true,
+      "true_A": 0,
+      "rms_edge_difference": 0.0,
+      "normal_cholesky_sha256": "6d7bd52e694b80a96865d040ac9385e61ac92767599bdc7707306493d31fd865",
+      "tumor_cholesky_sha256": "6d7bd52e694b80a96865d040ac9385e61ac92767599bdc7707306493d31fd865"
+    },
+    "null_t5": {
+      "paired_latent_correlation": 0.5,
+      "distribution": "t5",
+      "shift": true,
+      "true_A": 0,
+      "rms_edge_difference": 0.0,
+      "normal_cholesky_sha256": "6d7bd52e694b80a96865d040ac9385e61ac92767599bdc7707306493d31fd865",
+      "tumor_cholesky_sha256": "6d7bd52e694b80a96865d040ac9385e61ac92767599bdc7707306493d31fd865"
+    },
+    "null_asymmetric_radial": {
+      "paired_latent_correlation": 0.5,
+      "distribution": "asymmetric",
+      "shift": true,
+      "true_A": 0,
+      "rms_edge_difference": 0.0,
+      "normal_cholesky_sha256": "6d7bd52e694b80a96865d040ac9385e61ac92767599bdc7707306493d31fd865",
+      "tumor_cholesky_sha256": "6d7bd52e694b80a96865d040ac9385e61ac92767599bdc7707306493d31fd865"
+    },
+    "null_cancel_gauss": {
+      "paired_latent_correlation": 0.4,
+      "distribution": "normal",
+      "shift": true,
+      "true_A": 0,
+      "rms_edge_difference": 0.8674999098036065,
+      "normal_cholesky_sha256": "aebe704dd8a1ce27972a0097c5b95641ba5560235f88164faacbb1a7f89acd7d",
+      "tumor_cholesky_sha256": "5e3db10adb0281e63a37b0ee9ba64bba938a80a8eeadfc313b734b81a3a1ce0d"
+    },
+    "null_cancel_t5": {
+      "paired_latent_correlation": 0.5,
+      "distribution": "t5",
+      "shift": true,
+      "true_A": 0,
+      "rms_edge_difference": 0.8674999098036065,
+      "normal_cholesky_sha256": "aebe704dd8a1ce27972a0097c5b95641ba5560235f88164faacbb1a7f89acd7d",
+      "tumor_cholesky_sha256": "5e3db10adb0281e63a37b0ee9ba64bba938a80a8eeadfc313b734b81a3a1ce0d"
+    },
+    "null_cancel_skew": {
+      "paired_latent_correlation": 0.7,
+      "distribution": "skew",
+      "shift": true,
+      "true_A": 0,
+      "rms_edge_difference": 0.8674999098036065,
+      "normal_cholesky_sha256": "aebe704dd8a1ce27972a0097c5b95641ba5560235f88164faacbb1a7f89acd7d",
+      "tumor_cholesky_sha256": "5e3db10adb0281e63a37b0ee9ba64bba938a80a8eeadfc313b734b81a3a1ce0d"
+    },
+    "null_negative": {
+      "paired_latent_correlation": 0.5,
+      "distribution": "normal",
+      "shift": true,
+      "true_A": -0.025,
+      "rms_edge_difference": 0.025676004893116645,
+      "normal_cholesky_sha256": "83c7c1377d6214c9e6b2231f10c7d6923f76d87795d8bba6868f6aad144271c6",
+      "tumor_cholesky_sha256": "a4b488ff2be2d84300e3f8bb0b386caf69650ea9e5ed439bb0ae4f743187bdb5"
+    },
+    "new_null_rare_outliers": {
+      "paired_latent_correlation": 0.65,
+      "distribution": "rare",
+      "shift": true,
+      "true_A": 0,
+      "rms_edge_difference": 0.0,
+      "normal_cholesky_sha256": "6d7bd52e694b80a96865d040ac9385e61ac92767599bdc7707306493d31fd865",
+      "tumor_cholesky_sha256": "6d7bd52e694b80a96865d040ac9385e61ac92767599bdc7707306493d31fd865"
+    },
+    "new_null_cancel_asymmetric": {
+      "paired_latent_correlation": 0.2,
+      "distribution": "asymmetric",
+      "shift": true,
+      "true_A": 0,
+      "rms_edge_difference": 0.8674999098036065,
+      "normal_cholesky_sha256": "5e3db10adb0281e63a37b0ee9ba64bba938a80a8eeadfc313b734b81a3a1ce0d",
+      "tumor_cholesky_sha256": "aebe704dd8a1ce27972a0097c5b95641ba5560235f88164faacbb1a7f89acd7d"
+    },
+    "new_null_cancel_reverse_skew": {
+      "paired_latent_correlation": 0.85,
+      "distribution": "skew",
+      "shift": true,
+      "true_A": 0,
+      "rms_edge_difference": 0.8674999098036065,
+      "normal_cholesky_sha256": "5e3db10adb0281e63a37b0ee9ba64bba938a80a8eeadfc313b734b81a3a1ce0d",
+      "tumor_cholesky_sha256": "aebe704dd8a1ce27972a0097c5b95641ba5560235f88164faacbb1a7f89acd7d"
+    },
+    "new_null_negative_t5": {
+      "paired_latent_correlation": 0.4,
+      "distribution": "t5",
+      "shift": true,
+      "true_A": -0.025,
+      "rms_edge_difference": 0.04081790535887817,
+      "normal_cholesky_sha256": "aebe704dd8a1ce27972a0097c5b95641ba5560235f88164faacbb1a7f89acd7d",
+      "tumor_cholesky_sha256": "1f0dc36b8b3848cce652b639ec94eafbb4facfc3bf778b318abe21b11b84940b"
+    },
+    "new_null_high_dependence": {
+      "paired_latent_correlation": 0.95,
+      "distribution": "normal",
+      "shift": true,
+      "true_A": 0,
+      "rms_edge_difference": 0.0,
+      "normal_cholesky_sha256": "05f31ff652e6f684bb343cbdcb91a45ba3cd97a1fd0e3576bde684a96555b6df",
+      "tumor_cholesky_sha256": "05f31ff652e6f684bb343cbdcb91a45ba3cd97a1fd0e3576bde684a96555b6df"
+    },
+    "new_null_negative_radial": {
+      "paired_latent_correlation": 0.7,
+      "distribution": "independent_radial",
+      "shift": true,
+      "true_A": -0.01,
+      "rms_edge_difference": 0.015797480513079522,
+      "normal_cholesky_sha256": "5e3db10adb0281e63a37b0ee9ba64bba938a80a8eeadfc313b734b81a3a1ce0d",
+      "tumor_cholesky_sha256": "1df2fe6438c4e0a0d3a4e8ab481e4b42312658430ceccc2b3ce545bbfa7eaca0"
+    },
+    "gaussian_A0025": {
+      "paired_latent_correlation": 0.5,
+      "distribution": "normal",
+      "shift": true,
+      "true_A": 0.025,
+      "rms_edge_difference": 0.025644574094048262,
+      "normal_cholesky_sha256": "83c7c1377d6214c9e6b2231f10c7d6923f76d87795d8bba6868f6aad144271c6",
+      "tumor_cholesky_sha256": "76c76ff5c431e2f339a8888fcb69ea0448e18534222e2bcab71e068d8b37ba08"
+    },
+    "gaussian_A005": {
+      "paired_latent_correlation": 0.5,
+      "distribution": "normal",
+      "shift": true,
+      "true_A": 0.05,
+      "rms_edge_difference": 0.051289148188096524,
+      "normal_cholesky_sha256": "83c7c1377d6214c9e6b2231f10c7d6923f76d87795d8bba6868f6aad144271c6",
+      "tumor_cholesky_sha256": "6bf1f6ccae1a30ff15c9aab15be5b3ebf3b174ebfdf901a9395a1c14c43a061c"
+    },
+    "gaussian_A010": {
+      "paired_latent_correlation": 0.5,
+      "distribution": "normal",
+      "shift": true,
+      "true_A": 0.1,
+      "rms_edge_difference": 0.10257829637619305,
+      "normal_cholesky_sha256": "83c7c1377d6214c9e6b2231f10c7d6923f76d87795d8bba6868f6aad144271c6",
+      "tumor_cholesky_sha256": "e748ec2ec50dd3a363b5024ebe987647ff737a733b675ad5fef6ceb6d4dcfdd9"
+    },
+    "heavy_tail_A010": {
+      "paired_latent_correlation": 0.5,
+      "distribution": "t5",
+      "shift": true,
+      "true_A": 0.1,
+      "rms_edge_difference": 0.10257829637619305,
+      "normal_cholesky_sha256": "6d7bd52e694b80a96865d040ac9385e61ac92767599bdc7707306493d31fd865",
+      "tumor_cholesky_sha256": "50f61e98be3ac443c320a19ab685fb1e6e9013be538aac034728185e2d265c27"
+    },
+    "asymmetric_A010": {
+      "paired_latent_correlation": 0.5,
+      "distribution": "asymmetric",
+      "shift": true,
+      "true_A": 0.1,
+      "rms_edge_difference": 0.16203564640208254,
+      "normal_cholesky_sha256": "aebe704dd8a1ce27972a0097c5b95641ba5560235f88164faacbb1a7f89acd7d",
+      "tumor_cholesky_sha256": "cfd3cfda5b8b859f94a2519514b763a41eb8988dce35b325ee1f273446c4ae32"
+    },
+    "heterogeneous_A005": {
+      "paired_latent_correlation": 0.5,
+      "distribution": "normal",
+      "shift": true,
+      "true_A": 0.05,
+      "rms_edge_difference": 0.8258568760359221,
+      "normal_cholesky_sha256": "aebe704dd8a1ce27972a0097c5b95641ba5560235f88164faacbb1a7f89acd7d",
+      "tumor_cholesky_sha256": "af7b23b62aaa2f622a05bc8cde08d4fb62d105da1e2783259ccc107570658379"
+    }
+  }
+}

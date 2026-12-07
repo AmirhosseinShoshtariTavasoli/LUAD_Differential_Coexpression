@@ -1,0 +1,194 @@
+{
+  "utc": "2026-12-05T16:37:21.703301+00:00",
+  "qc_archive_sha256": "5a389e79d7d24037f76ed70f7e6f41d2fb5bbe6bd12039ffefe47d908ece7a83",
+  "qc_report_sha256": "d9ca4a2f75fbc293f2cd79cfcb03a889465ae667378369268861369a074dba07",
+  "reference_archive_sha256": "72d8a045fb4ba52437d6ce580dacbb6ee0999e1f6f8332145e3ee50df63b1522",
+  "local_matrix_sha256": "f1c9a5a823279a9eb411b6d584ef4d2e3dd50c8f89e692b4229bfbf137ca9389",
+  "design_sha256": "d3fba8eb810f953d027b762fdaf50f6646c48d79d6660bc76d99d3062a65edbe",
+  "script_sha256": "99fe31e3d1f9fae1acf13a0df95effc5471ef708349944cce7928579e755a6bf",
+  "seed": 9002026,
+  "permutations_per_module": 20000,
+  "alpha": 0.05,
+  "holm_family": 68,
+  "ordered_modules": [
+    [
+      "WGCNA_Beta10",
+      "Normal",
+      "black"
+    ],
+    [
+      "WGCNA_Beta10",
+      "Normal",
+      "blue"
+    ],
+    [
+      "WGCNA_Beta10",
+      "Normal",
+      "brown"
+    ],
+    [
+      "WGCNA_Beta10",
+      "Normal",
+      "green"
+    ],
+    [
+      "WGCNA_Beta10",
+      "Normal",
+      "magenta"
+    ],
+    [
+      "WGCNA_Beta10",
+      "Normal",
+      "pink"
+    ],
+    [
+      "WGCNA_Beta10",
+      "Normal",
+      "purple"
+    ],
+    [
+      "WGCNA_Beta10",
+      "Normal",
+      "red"
+    ],
+    [
+      "WGCNA_Beta10",
+      "Normal",
+      "turquoise"
+    ],
+    [
+      "WGCNA_Beta10",
+      "Normal",
+      "yellow"
+    ],
+    [
+      "WGCNA_Beta10",
+      "Tumor",
+      "black"
+    ],
+    [
+      "WGCNA_Beta10",
+      "Tumor",
+      "blue"
+    ],
+    [
+      "WGCNA_Beta10",
+      "Tumor",
+      "brown"
+    ],
+    [
+      "WGCNA_Beta10",
+      "Tumor",
+      "green"
+    ],
+    [
+      "WGCNA_Beta10",
+      "Tumor",
+      "pink"
+    ],
+    [
+      "WGCNA_Beta10",
+      "Tumor",
+      "red"
+    ],
+    [
+      "WGCNA_Beta10",
+      "Tumor",
+      "turquoise"
+    ],
+    [
+      "WGCNA_Beta10",
+      "Tumor",
+      "yellow"
+    ],
+    [
+      "Weighted_Leiden_2pct",
+      "Normal",
+      "1"
+    ],
+    [
+      "Weighted_Leiden_2pct",
+      "Normal",
+      "2"
+    ],
+    [
+      "Weighted_Leiden_2pct",
+      "Normal",
+      "3"
+    ],
+    [
+      "Weighted_Leiden_2pct",
+      "Normal",
+      "4"
+    ],
+    [
+      "Weighted_Leiden_2pct",
+      "Normal",
+      "5"
+    ],
+    [
+      "Weighted_Leiden_2pct",
+      "Normal",
+      "6"
+    ],
+    [
+      "Weighted_Leiden_2pct",
+      "Normal",
+      "7"
+    ],
+    [
+      "Weighted_Leiden_2pct",
+      "Normal",
+      "8"
+    ],
+    [
+      "Weighted_Leiden_2pct",
+      "Tumor",
+      "1"
+    ],
+    [
+      "Weighted_Leiden_2pct",
+      "Tumor",
+      "2"
+    ],
+    [
+      "Weighted_Leiden_2pct",
+      "Tumor",
+      "3"
+    ],
+    [
+      "Weighted_Leiden_2pct",
+      "Tumor",
+      "4"
+    ],
+    [
+      "Weighted_Leiden_2pct",
+      "Tumor",
+      "5"
+    ],
+    [
+      "Weighted_Leiden_2pct",
+      "Tumor",
+      "6"
+    ],
+    [
+      "Weighted_Leiden_2pct",
+      "Tumor",
+      "7"
+    ],
+    [
+      "Weighted_Leiden_2pct",
+      "Tumor",
+      "8"
+    ]
+  ],
+  "module_gene_order": "Frozen membership CSV order",
+  "rng": "NumPy default_rng PCG64",
+  "undefined_null_policy": "Any undefined null statistic or constant null distribution makes that statistic untestable, p=1 for Holm",
+  "comparison": "Upper tail >= observed, plus one; no independent-edge p-values",
+  "module_analysis_authorized": true,
+  "holdout_access_authorized": false,
+  "phase13_tuning_authorized": false,
+  "python": "3.12.3",
+  "numpy": "2.5.5"
+}

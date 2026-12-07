@@ -1,0 +1,85 @@
+{
+  "status": "SCREENING_COMPLETE_REVIEW_REQUIRED",
+  "candidate_summary": [
+    {
+      "Method": "ORIGINAL_IF_Z",
+      "Mode": "NATIVE",
+      "Cells": 216,
+      "PASS": 40,
+      "FAIL": 157,
+      "INDETERMINATE": 19,
+      "Worst_Rate_Over_Alpha": 38.86,
+      "Mean_N77_Power_At_Holm_First": 0.40358
+    },
+    {
+      "Method": "FISHER_IF_T",
+      "Mode": "NATIVE",
+      "Cells": 216,
+      "PASS": 16,
+      "FAIL": 155,
+      "INDETERMINATE": 45,
+      "Worst_Rate_Over_Alpha": 15.34,
+      "Mean_N77_Power_At_Holm_First": 0.35282
+    },
+    {
+      "Method": "FISHER_IF_T",
+      "Mode": "SIMULATION_ENVELOPE",
+      "Cells": 216,
+      "PASS": 216,
+      "FAIL": 0,
+      "INDETERMINATE": 0,
+      "Worst_Rate_Over_Alpha": 0.5365,
+      "Mean_N77_Power_At_Holm_First": 0.06776000000000001
+    },
+    {
+      "Method": "FISHER_JACKKNIFE_T",
+      "Mode": "NATIVE",
+      "Cells": 216,
+      "PASS": 103,
+      "FAIL": 36,
+      "INDETERMINATE": 77,
+      "Worst_Rate_Over_Alpha": 4.36,
+      "Mean_N77_Power_At_Holm_First": 0.31412000000000007
+    },
+    {
+      "Method": "FISHER_JACKKNIFE_T",
+      "Mode": "SIMULATION_ENVELOPE",
+      "Cells": 216,
+      "PASS": 216,
+      "FAIL": 0,
+      "INDETERMINATE": 0,
+      "Worst_Rate_Over_Alpha": 0.54,
+      "Mean_N77_Power_At_Holm_First": 0.10539999999999998
+    },
+    {
+      "Method": "FISHER_GAUSSIAN_Z",
+      "Mode": "NATIVE",
+      "Cells": 216,
+      "PASS": 33,
+      "FAIL": 128,
+      "INDETERMINATE": 55,
+      "Worst_Rate_Over_Alpha": 228.36,
+      "Mean_N77_Power_At_Holm_First": 0.41798
+    }
+  ],
+  "screen_cells": 1296,
+  "expression_content_accessed": false,
+  "holdout_accessed": false,
+  "expression_parsing_authorized": false,
+  "previous_report_sha256": "a98cb2b884ab67e9245afc21072ea660d10a58dfd4d9da6572b3decd00dadfd3",
+  "previous_archive_sha256": "8d33519e8f9f491ab0002edc66854866eff9e8eb2503782abaace6b6be4ba208",
+  "protocol_sha256": "68f7ec77864637598d703a308061baddce01578da655877267acd0ea05d53e42",
+  "step84D_report_sha256": "d2c97aa67fcd1abbdc39112809e2ae4a57fb3e133af56097d853e7f339a71a23",
+  "step85A_report_sha256": "f0beb7d59ea11dbc9df0191ac586a21c92af7b9ce219400bd99387a3cc1f8022",
+  "sealed_compressed_sha256": "5a9282117c1566f231074a1b285bf113793d38d26c38336eb05131e598bedecc",
+  "script_sha256": "221f8e763cc494ebbc11e1f9d185e3bd45da2c11ada391a6da4b05934e70a493",
+  "output_hashes": {
+    "Step85B2_Candidate_Summary.csv": "3cb62e6bd29ec6df28ea31c40258a8313efc4a89f38d4728c3e6ae025f7d374a",
+    "Step85B2_Design.json": "9cabc5d8965c8d386412a12c1f14a6c918f1423b09117b6801def842e8a409fb",
+    "Step85B2_Frozen_Candidate_Cutoffs.csv": "b7721fe40c4072d7e9ff0ba6d60c2a1e3c259d458739fbe681fb825565db016a",
+    "Step85B2_Null_Screen.csv": "d81878b3ed4b56d2652b08817130b8cf6aeb20187d265011de3a370eb6f467ae",
+    "Step85B2_Power.csv": "a1ca2eea6ea16637c75590c619a1bbab41864eeff7156a0c52395921c1b214bd",
+    "Step85B2_Studentized_Bootstrap_Pilot.csv": "cd27dfdb0da12f71feecd4f2bd743909ff4383e09d642a739adb1a3d17590945",
+    "Step85B2_Training_Cutoffs.csv": "4e2a83043c96e11818e4a2a8a465c461bc2cf615aac22b5a6ba4a69d4d6e2edf"
+  }
+}

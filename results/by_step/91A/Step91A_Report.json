@@ -1,0 +1,50 @@
+{
+  "status": "PASS_COVARIATE_INVENTORY_REVIEW_REQUIRED",
+  "pairs": 77,
+  "age_available": 77,
+  "age_min": 38,
+  "age_max": 82,
+  "age_mean": 64.02597402597402,
+  "age_median": 65,
+  "sex_counts": {
+    "male": 44,
+    "female": 33
+  },
+  "smoking_counts": {
+    "smoker": 30,
+    "never smoker": 34,
+    "NA": 3,
+    "current smoker": 10
+  },
+  "stage_counts": {
+    "1A": 28,
+    "2A": 5,
+    "1B": 22,
+    "3A": 8,
+    "4": 4,
+    "2B": 6,
+    "NA": 2,
+    "3B": 2
+  },
+  "complete_age_sex_smoking": 74,
+  "complete_all_four": 73,
+  "paired_age_sex_smoking_disagreements": 0,
+  "normal_stage_not_applicable": true,
+  "source_archives": {
+    "module": "e252b55024054fb3331693892bcca74341f71719c076a00b49fb83f68ba0b2b8",
+    "metadata": "afcfd641bd8742422b21e0e2c0fb56a9c6a9cf8cb736fd701cf41130d686847d",
+    "lock": "fd0728def2171a38f8f0def7a1d2ad0aa8ecc647b5b0f041f78ed2e16a2e31ae"
+  },
+  "expression_accessed": false,
+  "holdout_accessed": false,
+  "adjusted_analysis_performed": false,
+  "phase13_tuning_authorized": false,
+  "local_covariate_sha256": "4a9d7b0ca06211e55bebc513bcd9145104fb9a7faa86575c49a6c18852616988",
+  "local_covariate_path": "Results\\Step91\\Step91A_Run_20261205T165453_725159Z\\Patient_Covariates_LOCAL_ONLY.csv",
+  "script_sha256": "b91227482543064a5d8ab6e9bcfe6c1aaa4ce1e356a5e6003b21c7680a2b576a",
+  "output_hashes": {
+    "Covariate_Completeness.csv": "e2a0601ab135481b051e1adc48b3fd1d9f431c0b718f3c6a5984442e17104539",
+    "Covariate_Category_Counts.csv": "79a30599c60374566005934c972de4629874037cd762ce453b517ce87c5ada9a",
+    "Proposed_Sensitivity_Design.md": "632d4d18df48fa7575c657741fe35c5ee691cda1cca12b4763ae30eb6cdcc422"
+  }
+}

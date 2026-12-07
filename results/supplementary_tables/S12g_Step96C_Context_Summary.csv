@@ -1,0 +1,5 @@
+Group,Frozen_Edges,Eligible,Unavailable,Shared_Cluster,Shared_Label_Only,Disjoint_Detected_Labels,Undetected_Endpoint,Shared_Cell_Type,Shared_Cluster_Fraction_All,Shared_Cluster_Fraction_Eligible
+ALL_200,200,197,3,178,8,4,7,186,0.89,0.9035532994923858
+RNA_CONFIRMED_20,20,20,0,19,0,1,0,19,0.95,0.95
+RNA_ROBUST_149,149,146,3,140,4,2,0,144,0.9395973154362416,0.958904109589041
+PROTEIN_AGREEMENT_51,51,51,0,50,0,1,0,50,0.9803921568627451,0.9803921568627451

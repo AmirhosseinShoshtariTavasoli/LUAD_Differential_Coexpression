@@ -1,0 +1,11 @@
+Phase,Path,Bytes
+phase 1,phase 1/download-file/Step18C_GSE19804_Project_Archive_WITH_NOTEBOOK.zip,120125506
+phase 2,phase 2/step-19/Step25/Phase2_GSE19804_GSE32863_Reproducibility_Archive.zip,57424330
+phase 3,phase 3/Results/Step31/Phase3_GSE19804_GSE32863_Reproducibility_Archive.zip,11010797
+phase 4,phase 4/Results/Step46/Phase4_GSE19804_GSE32863_Reproducibility_Archive.zip,142261957
+phase 5,phase 5/Results/Step56/Phase5_TCGA_LUAD_GSE31210_Reproducibility_Archive.zip,241276217
+phase 6,phase 6/Results/Step64/Phase6_GSE19804_GSE32863_Reproducibility_Archive.zip,19193178
+phase 7,phase 7/Results/Step72/Phase7_TCGA_LUAD_GSE31210_Reproducibility_Archive.zip,1635080
+phase 8,phase 8/Results/Step77B1_Evidence_Package.zip,2140469
+phase 8,phase 8/Results/Step77B2A_Evidence_Package.zip,2985195
+phase 8,phase 8/Results/Step80/Run_20261204T155542_084379Z/Step80_Bounded_Research_Archive.zip,5633162

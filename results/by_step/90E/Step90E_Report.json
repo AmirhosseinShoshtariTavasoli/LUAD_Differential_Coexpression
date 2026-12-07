@@ -1,0 +1,40 @@
+{
+  "status": "PASS_FINAL_MODULE_ARCHIVE_AUDIT",
+  "genes": 994,
+  "pairs": 77,
+  "modules": 34,
+  "memberships": 3304,
+  "qc_output_hashes_verified": 12,
+  "pre_qc_hashes_verified": 9,
+  "preservation_output_hashes_verified": 4,
+  "connectivity_output_hashes_verified": 3,
+  "preservation_hypotheses_verified": 68,
+  "density_reject": 30,
+  "pattern_reject": 32,
+  "both_reject": 29,
+  "either_reject": 33,
+  "positive_delta": 16,
+  "negative_delta": 18,
+  "same_discovery_direction": 24,
+  "descriptive_interval_counts": {
+    "NEGATIVE": 7,
+    "INCLUDES_ZERO": 15,
+    "POSITIVE": 12
+  },
+  "module_draws_invalid": 1655,
+  "modules_with_invalid_draws": 5,
+  "min_bootstrap_valid_fraction": 0.9517,
+  "connectivity_archive_sha256": "aa7d65ae34454f1c89d85dcdecf9dc9d91c5d16712d6b03c439b01bc0e185c8e",
+  "preservation_archive_sha256": "22232b6d8fe678b3c277c8b35e344011f47cb783c6aee2809344b0cdaf1c40a3",
+  "qc_archive_sha256": "5a389e79d7d24037f76ed70f7e6f41d2fb5bbe6bd12039ffefe47d908ece7a83",
+  "local_matrix_sha256": "f1c9a5a823279a9eb411b6d584ef4d2e3dd50c8f89e692b4229bfbf137ca9389",
+  "script_sha256": "eba0404eb04cc39ced181b374a08179fb1d1fdd05775596b5dd45be8212dcb82",
+  "new_expression_accessed": false,
+  "holdout_accessed": false,
+  "phase13_tuning_authorized": false,
+  "note": "Archive-level verification; does not rerun raw matrices, permutations or bootstrap. Preservation is a competitive gene-label test conditional on exchangeability, not full NetRep. Connectivity changes are descriptive only. No joint error-control claim across hypothesis families.",
+  "output_hashes": {
+    "Step90E_Integrated_Module_Results.csv": "c65fd4c9b9cd9eabf5d7ae015feafca6f90949459a59c1d9153c1c576dd24555",
+    "Step90E_Group_Summary.csv": "1ddb57e8c1e80cc4a1c82e7b4a483a5501f2cca7f5daa97baed8266e51c220e6"
+  }
+}

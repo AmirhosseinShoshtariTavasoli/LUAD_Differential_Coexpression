@@ -1,0 +1,40 @@
+{
+  "status": "ALGORITHM_AND_EVALUATION_PROTOCOL_FROZEN_REVIEW_REQUIRED",
+  "algorithm_frozen": true,
+  "lambda_value": 1.0,
+  "density_per_sign": 0.01,
+  "genes": 1000,
+  "reference_methods": 6,
+  "reference_graphs": 12,
+  "selected_edge_records": 59940,
+  "community_records": 12000,
+  "fresh_simulation_seed": 9403026,
+  "fresh_replicates_per_scenario": 100,
+  "holdout": "GSE140343",
+  "holdout_accessed": false,
+  "holdout_access_authorized": false,
+  "primary_cohort_used_for_tuning": false,
+  "performance_claim_authorized": false,
+  "source_archive_sha256": "72d8a045fb4ba52437d6ce580dacbb6ee0999e1f6f8332145e3ee50df63b1522",
+  "step94a_archive_sha256": "fda1a2ea1039880cee205fc3374465055d3cb5b7b1a63e2de0705d85d29e58a4",
+  "step92b_archive_sha256": "66dd7047d1b533e0d5aea40a8db35871d416f8a34198db803aa1b1a278c0af9b",
+  "code_hashes": {
+    "Step92A_Develop_Reproducibility_Edge_Scores_v2.py": "6443f484584ee96f9e5b13d42ec8cc516a8ac59206941091835ca40ae4e80ed3",
+    "Step92B_Construct_Reproducibility_Communities.py": "8dc43033774dc20bbb1a7d953fc1c4fd09850e79688f45e0225eef897510940c",
+    "Step93A_Benchmark_Paired_Simulations.py": "2c28415bb62553907a710ea022e28f92f9a50431bf0e58d904d1b565f102d13c",
+    "Step93D2_Benchmark_DGCA_Package.py": "c47eb6b534beb2b7d4e24c1b6bb0fe7687ec079b6691cd4420aefab205399cb0",
+    "Step93B_Benchmark_Extended_Topologies.py": "2276a53f3544c7aa6d27e3026528d111c3c543e581415b641e87f5731a49635c",
+    "Step93C_Fisher_Benchmark_And_Package_Preflight.py": "a36a41dfeaa68e5ce8c1581d5fe1436924173e553856a57396f2d131d5ab6b23",
+    "Step94A_Ablation_And_Density_Sensitivity.py": "195cb469f3e95756c4e35cd473a8fc504a842d0793f93086851d0fc3d2228626",
+    "Step94B_Freeze_Algorithm_And_Evaluation.py": "5570deeeca04185867b31c3cc6866e1bcd89c0e138a69e54a905f9388b76f9a0"
+  },
+  "numpy_version": "2.5.5",
+  "networkx_version": "3.7",
+  "output_hashes": {
+    "Step94B_Frozen_Communities.csv": "3fea87421b2032b7947baca148ab46395bd1d02ab2784c2dcd56bf0707f3a0ab",
+    "Step94B_Frozen_Edges.csv": "471e362dd6634397b545416df7713b81f6cd4272d5079b5370dc8e3091575d60",
+    "Step94B_Frozen_Genes.csv": "bffbdd48491e69ac1dbf2726e7fcb1f1a22cee268ff7f93a25446c0827301106",
+    "Step94B_Frozen_Graph_Summary.csv": "52078a447f84dc15cdeb2cffe220d98d6893643d3c3ce113a737ef42a20f84f7",
+    "Step94B_Frozen_Protocol.md": "bb256e3969435357c296b548872ca80b83e80117213c877373091f23909111db"
+  }
+}

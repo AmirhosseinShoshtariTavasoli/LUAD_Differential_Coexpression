@@ -1,0 +1,50 @@
+{
+  "status": "COMPLETE_UNCERTAINTY_REVIEW_REQUIRED",
+  "pairs": 77,
+  "primary_edges": 198,
+  "secondary_family": 200,
+  "global_aligned_mean": 0.4407109475330764,
+  "global_jackknife_SE": 0.041382289524869234,
+  "global_T": 10.649747817075836,
+  "global_cutoff": 2.0256474173366197,
+  "global_decision": "REJECT_H0",
+  "secondary_cutoff": 4.8055403543250925,
+  "secondary_confirmed": 20,
+  "secondary_not_confirmed": 178,
+  "secondary_untestable": 2,
+  "bootstrap_replicates": 20000,
+  "bootstrap_seed": 8802026,
+  "global_bootstrap_valid": 19987,
+  "global_descriptive_percentile_95": [
+    0.359457556711877,
+    0.5191769235382725
+  ],
+  "edge_descriptive_intervals": 198,
+  "edge_invalid_interval_count": 0,
+  "calibration": {
+    "global_null_cells": 14,
+    "global_max_rate": 0.03925,
+    "global_max_MC_upper": 0.04469123733739379,
+    "secondary_n77_marginal_cells": 32,
+    "secondary_max_rate": 0.00014,
+    "secondary_max_MC_upper": 0.00024049506215162892,
+    "secondary_n77_family_cells": 3,
+    "secondary_max_simulated_FWER": 0.0062,
+    "secondary_max_FWER_MC_upper": 0.011524299250974085,
+    "secondary_mean_simulated_power": 0.10412999999999999
+  },
+  "interval_note": "Paired patient percentile bootstrap, descriptive only; no validated 95% coverage claim, no simultaneous coverage or selection-adjusted inference. All fixed decisions unchanged.",
+  "multiplicity_note": "Secondary fixed Bonferroni-style simulation envelope at .05/200; no exact p-values, no unconditional FWER guarantee, no joint primary-secondary experiment-wise control claim.",
+  "p_values_computed": false,
+  "decisions_changed": false,
+  "holdout_accessed": false,
+  "module_analysis_performed": false,
+  "phase13_tuning_authorized": false,
+  "step87_archive_sha256": "071e45b8c2ffd6ba7edd771456d155730e41059f1cc918c00af523ca1ab88bfa",
+  "local_matrix_sha256": "5add28d165eeb0d57e280a7f5d78d40db323ea943d06316da4a2047504b9d8e5",
+  "script_sha256": "37fd13249982aac1ad2191745718f0e8a5e028da81e3693f73dcc649b0e76a97",
+  "output_hashes": {
+    "Step88_All_Edge_Uncertainty.csv": "df5bd7defddad50651584f2c781847c937a27fb98cbe05f976fdf9ba18344fe9",
+    "Step88_Confirmed_Edges.csv": "0110cabb89ed98231cd5c6a358e74fb5c1721d66e924b5f63969fbfdfff2c70a"
+  }
+}

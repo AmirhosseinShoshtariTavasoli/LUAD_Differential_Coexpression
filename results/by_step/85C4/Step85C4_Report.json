@@ -1,0 +1,46 @@
+{
+  "status": "PASS_REDUCED_GRAPH_CALIBRATION_REVIEW_REQUIRED",
+  "genes": 152,
+  "edges": 198,
+  "supported_rows": 250,
+  "excluded_rows": 10,
+  "excluded_gene": "MUC5AC",
+  "excluded_edge_ranks": [
+    21,
+    26
+  ],
+  "cutoff": 2.0256474173366197,
+  "null_pass": 14,
+  "null_total": 14,
+  "max_null_upper": 0.04469123733739379,
+  "power": {
+    "gaussian_A0025": 0.632,
+    "gaussian_A005": 0.9925,
+    "gaussian_A010": 1.0,
+    "heavy_tail_A010": 0.9731666666666666,
+    "asymmetric_A010": 0.8208333333333333,
+    "heterogeneous_A005": 0.9801666666666666
+  },
+  "expression_accessed": false,
+  "differential_outcome_access_authorized": false,
+  "holdout_accessed": false,
+  "technical_QC_complete": false,
+  "freeze_report_sha256": "20384bcc7175d4966b9d0d023709dfbaa78abb3c89708b26ee09076f82b49eb9",
+  "script_sha256": "7ef5b9b5dd1ab05dab5697f208c8321308143433c7e64ed013cb8f2417aa9727",
+  "protocol_sha256": "68f7ec77864637598d703a308061baddce01578da655877267acd0ea05d53e42",
+  "step84D_report_sha256": "d2c97aa67fcd1abbdc39112809e2ae4a57fb3e133af56097d853e7f339a71a23",
+  "step85A_report_sha256": "f0beb7d59ea11dbc9df0191ac586a21c92af7b9ce219400bd99387a3cc1f8022",
+  "sealed_compressed_sha256": "5a9282117c1566f231074a1b285bf113793d38d26c38336eb05131e598bedecc",
+  "output_hashes": {
+    "Excluded_Frozen_Edges.csv": "5b825a526f114d4ad022fe2151a023871b9929216af846bee6ea722919c49073",
+    "Excluded_Unsupported_Features.csv": "3d0251c5171ad90530b168394724e12288ab3e74057b81e96141fb5a3367ef6c",
+    "Fit.csv": "7c63692c112fb65c47a79f7697c70c64cae81a87a868415af5706e18227db146",
+    "Frozen_Cutoff.json": "c33baa21d59ee23f4e247eef563c03614655098d308a78814bd9d18cc5175f2c",
+    "Frozen_Simulation_Design.json": "a10305c01f4d08654c08b1b0f1f64b421f2472f686e2efb31d2184c2f6f9a941",
+    "Frozen_Supported_Features.csv": "72f33211679663a95b3cf74f2be20fcead123e845c32e50fb6c2699d658cc8df",
+    "Independent_Null.csv": "aae654ee7f0367f2881fe111a54df928b4d1112fb954fd4ba86638305b586734",
+    "Power.csv": "258356354c8a16c6963d190a930964ebf1739af0420dd233e5e47fa17918f40f",
+    "Reduced_Frozen_Edges.csv": "fa21253597ec1a6ed3ea93aa1333f6faa00a099d463c56dcceb8d94a759a1364",
+    "Technical_Coverage_Amendment.md": "a4c1301e91cb89d07f0b1ee06a210d02431339e172ae32bf13ade93645fae91f"
+  }
+}

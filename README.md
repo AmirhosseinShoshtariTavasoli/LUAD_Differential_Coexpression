@@ -1,0 +1,37 @@
+# Cross-cohort replication of lung adenocarcinoma differential coexpression networks
+
+Research reproducibility archive for **Cross-cohort replication of lung adenocarcinoma differential coexpression networks with protein and cellular-context evidence**.
+
+**Release status: private review candidate, not an independently validated end-to-end rerun.** The original analysis distinguished frozen RNA validation, competitive module preservation, descriptive sensitivity and protein/cellular context, and a negative comparative method benchmark. This repository does not establish clinical utility or algorithmic superiority.
+
+## Repository map
+
+| Directory | Purpose |
+|---|---|
+| `scripts/` | Ordered original Python/R analysis and figure-generation scripts |
+| `data/` | Source catalog and frozen discovery targets, not raw expression |
+| `protocols/` | Original statistical protocol, amendments and archived designs |
+| `results/` | Main, supplementary and step-level derived outputs |
+| `figures/` | Main, supplementary and audit figures |
+| `reproducibility/` | Exact review archives suitable for private review; staging helper |
+| `environment/` | Recorded environment and replay dependencies |
+| `manifests/` | Execution order, source lineage, archive audits and hashes |
+| `tests/` | Portable archive-derived verification |
+| `docs/` | Reproduction instructions and outstanding release gates |
+
+## Quick check
+
+From the repository root, run `python tests/verify_repository.py` (Python 3.10+; no third-party packages). This checks packaged hashes and recomputes selected counts from saved edge tables. It does not rerun inference from expression matrices.
+
+Read [REPRODUCE.md](docs/REPRODUCE.md), [MISSING_INPUTS.md](docs/MISSING_INPUTS.md), and [RELEASE_REVIEW.md](docs/RELEASE_REVIEW.md) before uploading or executing scripts. See `manifests/script_execution_index.csv` for step order and version status.
+
+## Cohorts
+
+GSE19804 (60 historical discovery pairs); GSE32863 (57 development pairs in the methodological extension); GSE40419 (77 primary paired RNA validation); GSE140343 (49 frozen method-holdout pairs); CPTAC-LUAD PDC000153 (101 matched protein pairs, edge-specific complete cases); HPA v23.0 (reference lung clusters). See `data/source_catalog.csv`.
+
+## Citation and licensing
+
+Manuscript is in preparation. Add confirmed author names, persistent DOI and code licence before public release; do not imply a published article or distribute third-party source files without permission. See `CITATION.cff` and `LICENSE_STATUS.md`.
+
+## Verified publication replay
+The original M06/M08 generators ran successfully against staged recovered archives: all 3 main and 50 supplementary CSVs matched the archived bytes. See [test report](docs/REPRODUCTION_TEST_REPORT.md). This is not a full expression-to-result rerun.

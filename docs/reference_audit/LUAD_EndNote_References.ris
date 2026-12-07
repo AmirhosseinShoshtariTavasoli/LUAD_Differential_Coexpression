@@ -1,0 +1,386 @@
+TY  - JOUR
+ID  - LUAD-01
+AU  - Sung
+TI  - Global cancer statistics 2024: GLOBOCAN estimates of incidence and mortality worldwide for 34 cancers in 186 countries
+JO  - CA Cancer J Clin
+PY  - 2026
+UR  - https://doi.org/10.3322/caac.70090
+DO  - 10.3322/caac.70090
+N1  - Manuscript reference 1; working record; verify complete author list and bibliographic metadata against DOI or PMID before submission.
+ER  - 
+
+TY  - JOUR
+ID  - LUAD-02
+AU  - Cancer Genome Atlas Research Network
+TI  - Comprehensive molecular profiling of lung adenocarcinoma
+JO  - Nature
+PY  - 2014
+UR  - https://doi.org/10.1038/nature13385
+DO  - 10.1038/nature13385
+N1  - Manuscript reference 2; working record; verify complete author list and bibliographic metadata against DOI or PMID before submission.
+ER  - 
+
+TY  - JOUR
+ID  - LUAD-03
+AU  - Gillette
+TI  - Proteogenomic Characterization Reveals Therapeutic Vulnerabilities in Lung Adenocarcinoma
+JO  - Cell
+PY  - 2020
+UR  - https://doi.org/10.1016/j.cell.2020.06.013
+DO  - 10.1016/j.cell.2020.06.013
+N1  - Manuscript reference 3; working record; verify complete author list and bibliographic metadata against DOI or PMID before submission.
+ER  - 
+
+TY  - JOUR
+ID  - LUAD-04
+AU  - Langfelder
+AU  - Horvath
+TI  - WGCNA: an R package for weighted correlation network analysis
+JO  - BMC Bioinformatics
+PY  - 2008
+UR  - https://doi.org/10.1186/1471-2105-9-559
+DO  - 10.1186/1471-2105-9-559
+N1  - Manuscript reference 4; working record; verify complete author list and bibliographic metadata against DOI or PMID before submission.
+ER  - 
+
+TY  - JOUR
+ID  - LUAD-05
+AU  - Tesson
+TI  - DiffCoEx: a simple and sensitive method to find differentially coexpressed gene modules
+JO  - BMC Bioinformatics
+PY  - 2010
+UR  - https://doi.org/10.1186/1471-2105-11-497
+DO  - 10.1186/1471-2105-11-497
+N1  - Manuscript reference 5; working record; verify complete author list and bibliographic metadata against DOI or PMID before submission.
+ER  - 
+
+TY  - JOUR
+ID  - LUAD-06
+AU  - McKenzie
+TI  - DGCA: A comprehensive R package for Differential Gene Correlation Analysis
+JO  - BMC Systems Biology
+PY  - 2016
+UR  - https://doi.org/10.1186/s12918-016-0349-1
+DO  - 10.1186/s12918-016-0349-1
+N1  - Manuscript reference 6; working record; verify complete author list and bibliographic metadata against DOI or PMID before submission.
+ER  - 
+
+TY  - JOUR
+ID  - LUAD-07
+AU  - He
+TI  - A robust and fast two-sample test of equal correlations with an application to differential co-expression
+JO  - Statistics in Medicine
+PY  - 2023
+UR  - https://doi.org/10.1002/sim.9747
+DO  - 10.1002/sim.9747
+N1  - Manuscript reference 7; working record; verify complete author list and bibliographic metadata against DOI or PMID before submission.
+ER  - 
+
+TY  - JOUR
+ID  - LUAD-08
+AU  - Delgado-Chaves
+TI  - DRaCOon: a novel algorithm for pathway-level differential co-expression analysis in transcriptomics
+JO  - BMC Bioinformatics
+PY  - 2025
+UR  - https://doi.org/10.1186/s12859-025-06162-9
+DO  - 10.1186/s12859-025-06162-9
+N1  - Manuscript reference 8; working record; verify complete author list and bibliographic metadata against DOI or PMID before submission.
+ER  - 
+
+TY  - JOUR
+ID  - LUAD-09
+AU  - Zhou
+TI  - Identification of Key Genes With Differential Correlations in Lung Adenocarcinoma
+JO  - Front Cell Dev Biol
+PY  - 2021
+UR  - https://doi.org/10.3389/fcell.2021.675438
+DO  - 10.3389/fcell.2021.675438
+N1  - Manuscript reference 9; working record; verify complete author list and bibliographic metadata against DOI or PMID before submission.
+ER  - 
+
+TY  - JOUR
+ID  - LUAD-10
+AU  - Zhu
+TI  - MetaDCN: meta-analysis framework for differential co-expression network detection with an application in breast cancer
+JO  - Bioinformatics
+PY  - 2017
+UR  - https://doi.org/10.1093/bioinformatics/btw788
+DO  - 10.1093/bioinformatics/btw788
+N1  - Manuscript reference 10; working record; verify complete author list and bibliographic metadata against DOI or PMID before submission.
+ER  - 
+
+TY  - JOUR
+ID  - LUAD-11
+AU  - Guo
+TI  - MetaGSCA: A tool for meta-analysis of gene set differential coexpression
+JO  - PLoS Comput Biol
+PY  - 2021
+UR  - https://doi.org/10.1371/journal.pcbi.1008976
+DO  - 10.1371/journal.pcbi.1008976
+N1  - Manuscript reference 11; working record; verify complete author list and bibliographic metadata against DOI or PMID before submission.
+ER  - 
+
+TY  - JOUR
+ID  - LUAD-12
+AU  - Ritchie
+TI  - A Scalable Permutation Approach Reveals Replication and Preservation Patterns of Network Modules in Large Datasets
+JO  - Cell Systems
+PY  - 2016
+UR  - https://doi.org/10.1016/j.cels.2016.06.012
+DO  - 10.1016/j.cels.2016.06.012
+N1  - Manuscript reference 12; working record; verify complete author list and bibliographic metadata against DOI or PMID before submission.
+ER  - 
+
+TY  - JOUR
+ID  - LUAD-13
+AU  - Diedenhofen
+AU  - Musch
+TI  - cocor: A Comprehensive Solution for the Statistical Comparison of Correlations
+JO  - PLoS ONE
+PY  - 2015
+UR  - https://doi.org/10.1371/journal.pone.0121945
+DO  - 10.1371/journal.pone.0121945
+N1  - Manuscript reference 13; working record; verify complete author list and bibliographic metadata against DOI or PMID before submission.
+ER  - 
+
+TY  - JOUR
+ID  - LUAD-14
+AU  - Soltis
+TI  - Proteogenomic analysis of lung adenocarcinoma reveals tumor heterogeneity, survival determinants, and therapeutically relevant pathways
+JO  - Cell Reports Medicine
+PY  - 2022
+UR  - https://pubmed.ncbi.nlm.nih.gov/36384096/
+N1  - Manuscript reference 14; working record; verify complete author list and bibliographic metadata against DOI or PMID before submission.
+ER  - 
+
+TY  - JOUR
+ID  - LUAD-15
+AU  - Farahbod
+AU  - Pavlidis
+TI  - Untangling the effects of cellular composition on coexpression analysis
+JO  - Genome Research
+PY  - 2020
+UR  - https://pubmed.ncbi.nlm.nih.gov/32580998/
+N1  - Manuscript reference 15; working record; verify complete author list and bibliographic metadata against DOI or PMID before submission.
+ER  - 
+
+TY  - JOUR
+ID  - LUAD-16
+AU  - Zhang, Cuerdo, Halushka
+AU  - McCall
+TI  - The effect of tissue composition on gene co-expression
+JO  - Briefings in Bioinformatics 22(1):127–139
+PY  - 2021
+UR  - https://doi.org/10.1093/bib/bbz135
+DO  - 10.1093/bib/bbz135
+N1  - Manuscript reference 16; working record; verify complete author list and bibliographic metadata against DOI or PMID before submission.
+ER  - 
+
+TY  - JOUR
+ID  - LUAD-17
+AU  - Karlsson
+TI  - A single-cell type transcriptomics map of human tissues
+JO  - Science Advances
+PY  - 2021
+UR  - https://doi.org/10.1126/sciadv.abh2169
+DO  - 10.1126/sciadv.abh2169
+N1  - Manuscript reference 17; working record; verify complete author list and bibliographic metadata against DOI or PMID before submission.
+ER  - 
+
+TY  - JOUR
+ID  - LUAD-18
+AU  - Lu
+TI  - Integrated analyses of copy number variations and gene expression in lung adenocarcinoma
+JO  - PLoS ONE
+PY  - 2011
+UR  - https://doi.org/10.1371/journal.pone.0024829
+DO  - 10.1371/journal.pone.0024829
+N1  - Manuscript reference 18; working record; verify complete author list and bibliographic metadata against DOI or PMID before submission.
+ER  - 
+
+TY  - JOUR
+ID  - LUAD-19
+AU  - Selamat
+TI  - Genome-scale analysis of DNA methylation in lung adenocarcinoma and integration with mRNA expression
+JO  - Genome Research
+PY  - 2012
+UR  - https://doi.org/10.1101/gr.132662.111
+DO  - 10.1101/gr.132662.111
+N1  - Manuscript reference 19; working record; verify complete author list and bibliographic metadata against DOI or PMID before submission.
+ER  - 
+
+TY  - JOUR
+ID  - LUAD-20
+AU  - Seo
+TI  - The transcriptional landscape and mutational profile of lung adenocarcinoma
+JO  - Genome Research
+PY  - 2012
+UR  - https://doi.org/10.1101/gr.145144.112
+DO  - 10.1101/gr.145144.112
+N1  - Manuscript reference 20; working record; verify complete author list and bibliographic metadata against DOI or PMID before submission.
+ER  - 
+
+TY  - JOUR
+ID  - LUAD-21
+AU  - Xu
+TI  - Integrative Proteomic Characterization of Human Lung Adenocarcinoma
+JO  - Cell
+PY  - 2020
+UR  - https://doi.org/10.1016/j.cell.2020.05.043
+DO  - 10.1016/j.cell.2020.05.043
+N1  - Manuscript reference 21; working record; verify complete author list and bibliographic metadata against DOI or PMID before submission.
+ER  - 
+
+TY  - ELEC
+ID  - LUAD-22
+AU  - LinkedOmics
+TI  - Datasets for Lung Adenocarcinoma (CPTAC-LUAD)
+UR  - https://linkedomics.org/data_download/CPTAC-LUAD/
+N1  - Manuscript reference 22; working record; verify complete author list and bibliographic metadata against DOI or PMID before submission.
+ER  - 
+
+TY  - ELEC
+ID  - LUAD-23
+AU  - Human Protein Atlas
+TI  - Downloadable data, version 23.0
+PY  - 2023
+UR  - https://v23.proteinatlas.org/about/download
+N1  - Manuscript reference 23; working record; verify complete author list and bibliographic metadata against DOI or PMID before submission.
+ER  - 
+
+TY  - ELEC
+ID  - LUAD-24
+AU  - HGNC
+TI  - HUGO Gene Nomenclature Committee database
+UR  - https://www.genenames.org/
+N1  - Manuscript reference 24; working record; verify complete author list and bibliographic metadata against DOI or PMID before submission.
+ER  - 
+
+TY  - ELEC
+ID  - LUAD-25
+AU  - NCBI GEO
+TI  - NCBI-generated RNA-seq count data
+UR  - https://www.ncbi.nlm.nih.gov/geo/info/rnaseqcounts.html
+N1  - Manuscript reference 25; working record; verify complete author list and bibliographic metadata against DOI or PMID before submission.
+ER  - 
+
+TY  - JOUR
+ID  - LUAD-26
+AU  - Traag
+TI  - From Louvain to Leiden: guaranteeing well-connected communities
+JO  - Scientific Reports
+PY  - 2019
+UR  - https://doi.org/10.1038/s41598-019-41695-z
+DO  - 10.1038/s41598-019-41695-z
+N1  - Manuscript reference 26; working record; verify complete author list and bibliographic metadata against DOI or PMID before submission.
+ER  - 
+
+TY  - JOUR
+ID  - LUAD-27
+AU  - Holm
+TI  - A Simple Sequentially Rejective Multiple Test Procedure
+JO  - Scandinavian Journal of Statistics
+PY  - 1979
+UR  - https://doi.org/10.2307/4615733
+DO  - 10.2307/4615733
+N1  - Manuscript reference 27; working record; verify complete author list and bibliographic metadata against DOI or PMID before submission.
+ER  - 
+
+TY  - JOUR
+ID  - LUAD-28
+AU  - Blondel
+TI  - Fast unfolding of communities in large networks
+JO  - Journal of Statistical Mechanics: Theory and Experiment
+PY  - 2008
+UR  - https://doi.org/10.1088/1742-5468/2008/10/P10008
+DO  - 10.1088/1742-5468/2008/10/P10008
+N1  - Manuscript reference 28; working record; verify complete author list and bibliographic metadata against DOI or PMID before submission.
+ER  - 
+
+TY  - JOUR
+ID  - LUAD-29
+AU  - Urade
+TI  - Biochemical and Structural Characteristics, Gene Regulation, Physiological, Pathological and Clinical Features of Lipocalin-Type Prostaglandin D2 Synthase as a Multifunctional Lipocalin
+JO  - Frontiers in Physiology
+PY  - 2021
+UR  - https://doi.org/10.3389/fphys.2021.718002
+DO  - 10.3389/fphys.2021.718002
+N1  - Manuscript reference 29; working record; verify complete author list and bibliographic metadata against DOI or PMID before submission.
+ER  - 
+
+TY  - JOUR
+ID  - LUAD-30
+TI  - PTGDS is a potential marker for lung adenocarcinoma identified in a pancancer analysis
+JO  - Scientific Reports
+PY  - 2026
+UR  - https://doi.org/10.1038/s41598-026-38688-0
+DO  - 10.1038/s41598-026-38688-0
+N1  - Manuscript reference 30; working record; verify complete author list and bibliographic metadata against DOI or PMID before submission.
+ER  - 
+
+TY  - JOUR
+ID  - LUAD-31
+AU  - van Linge
+TI  - Uncovering metabolic pathways in human alveolar macrophages in response to lipopolysaccharide
+JO  - Clinical and Experimental Immunology
+PY  - 2025
+UR  - https://doi.org/10.1093/cei/uxaf028
+DO  - 10.1093/cei/uxaf028
+N1  - Manuscript reference 31; working record; verify complete author list and bibliographic metadata against DOI or PMID before submission.
+ER  - 
+
+TY  - JOUR
+ID  - LUAD-32
+AU  - Magkrioti
+TI  - The Autotaxin-Lysophosphatidic Acid Axis Promotes Lung Carcinogenesis
+JO  - Cancer Research
+PY  - 2018
+UR  - https://pubmed.ncbi.nlm.nih.gov/29724718/
+N1  - Manuscript reference 32; working record; verify complete author list and bibliographic metadata against DOI or PMID before submission.
+ER  - 
+
+TY  - JOUR
+ID  - LUAD-33
+AU  - Konen
+TI  - Autotaxin suppresses cytotoxic T cells via LPAR5 to promote anti-PD-1 resistance in non-small cell lung cancer
+JO  - Journal of Clinical Investigation
+PY  - 2023
+UR  - https://doi.org/10.1172/JCI163128
+DO  - 10.1172/JCI163128
+N1  - Manuscript reference 33; working record; verify complete author list and bibliographic metadata against DOI or PMID before submission.
+ER  - 
+
+TY  - JOUR
+ID  - LUAD-34
+AU  - Barata, Durum
+AU  - Seddon
+TI  - Flip the coin: IL-7 and IL-7R in health and disease
+JO  - Nature Immunology
+PY  - 2019
+UR  - https://doi.org/10.1038/s41590-019-0479-x
+DO  - 10.1038/s41590-019-0479-x
+N1  - Manuscript reference 34; working record; verify complete author list and bibliographic metadata against DOI or PMID before submission.
+ER  - 
+
+TY  - JOUR
+ID  - LUAD-35
+AU  - Roose
+TI  - A diacylglycerol-protein kinase C-RasGRP1 pathway directs Ras activation upon antigen receptor stimulation of T cells
+JO  - Molecular and Cellular Biology
+PY  - 2005
+UR  - https://doi.org/10.1128/MCB.25.11.4426-4441.2005
+DO  - 10.1128/MCB.25.11.4426-4441.2005
+N1  - Manuscript reference 35; working record; verify complete author list and bibliographic metadata against DOI or PMID before submission.
+ER  - 
+
+TY  - JOUR
+ID  - LUAD-36
+AU  - Takai
+TI  - Protein phosphatases 1 and 2A and their naturally occurring inhibitors: current topics in smooth muscle physiology and chemical biology
+JO  - Journal of Physiological Sciences
+PY  - 2018
+UR  - https://doi.org/10.1007/s12576-017-0556-6
+DO  - 10.1007/s12576-017-0556-6
+N1  - Manuscript reference 36; working record; verify complete author list and bibliographic metadata against DOI or PMID before submission.
+ER  - 
+

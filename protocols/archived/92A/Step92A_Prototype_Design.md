@@ -1,0 +1,9 @@
+# Step 92A — Reproducibility-aware edge-weight prototype
+
+Development sources: raw paired Step32C matrices from the original Phase4 archive only. GSE19804 has 60 complete pairs; GSE32863 has 57 complete pairs (116 sample records, two unmatched patients 3023 and 3035). Patient counts were corrected by matching archived GEO metadata and Step32C patient identities before scoring. The 1,000-gene universe was previously selected using old data, including an availability/nonconstant gate across both cohorts; it is not an unbiased genome-wide universe.
+
+For each edge and cohort, delta is tumor Pearson r minus adjacent-normal Pearson r. SE is the delete-one-patient-pair jackknife standard error of raw delta. For concordant nonzero directions, the prototype weight is max(0, min(|delta1|-lambda*SE1, |delta2|-lambda*SE2)); discordant or undefined-SE edges receive zero weight and retain their status. Direction is stored separately. Lambda=1 is a development default, not a significance threshold or confidence bound.
+
+The unpenalized weakest-cohort score is a required ablation; additional equal-information comparisons will include absolute mean signed effect and established differential network methods, with graph density and clustering matched where possible. Community detection, simulation benchmarks and parameter locking follow in Steps 92B–94. Compare sign-specific weighted networks using a common clustering engine; do not claim new clustering optimization solely from edge reweighting. If positive-weight edges are fewer than the target density, report the shortfall rather than insert zero-weight edges.
+
+No primary-cohort outcomes were used as numerical inputs; GSE40419 outcomes were already seen in Phase12, so this is not a blinded development exercise. GSE140343 remains the distinct untouched evaluation cohort. No new expression data, no holdout access, no inferential decisions, no performance or novelty claim.
