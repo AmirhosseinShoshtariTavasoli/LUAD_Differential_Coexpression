@@ -1,8 +1,10 @@
-# Cross-cohort replication of lung adenocarcinoma differential coexpression networks
+# Cross-cohort replication of differential co-expression networks in lung adenocarcinoma with transcriptomic and proteomic evidence
 
-Research reproducibility archive for **Cross-cohort replication of lung adenocarcinoma differential coexpression networks with protein and cellular-context evidence**.
+Research reproducibility archive accompanying the manuscript entitled **Cross-cohort replication of differential co-expression networks in lung adenocarcinoma with transcriptomic and proteomic evidence**, currently under consideration at Biology Direct.**.
 
-**Release status: private review candidate, not an independently validated end-to-end rerun.** The original analysis distinguished frozen RNA validation, competitive module preservation, descriptive sensitivity and protein/cellular context, and a negative comparative method benchmark. This repository does not establish clinical utility or algorithmic superiority.
+**Release status: publicly accessible research reproducibility archive, not an independently validated end-to-end rerun.**
+
+The original analysis distinguished frozen RNA validation, competitive module preservation, descriptive sensitivity analyses, protein and cellular-context evidence, and a negative comparative methodological benchmark. This repository does not establish clinical utility or algorithmic superiority.
 
 ## Repository map
 
