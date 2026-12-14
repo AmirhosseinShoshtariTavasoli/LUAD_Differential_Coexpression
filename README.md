@@ -33,7 +33,13 @@ GSE19804 (60 historical discovery pairs); GSE32863 (57 development pairs in the 
 
 ## Citation and licensing
 
-Manuscript is in preparation. Add confirmed author names, persistent DOI and code licence before public release; do not imply a published article or distribute third-party source files without permission. See `CITATION.cff` and `LICENSE_STATUS.md`.
+The associated manuscript is currently under consideration at Biology Direct.
+
+Author: Amirhossein Shoshtari Tavasoli
+
+ORCID: https://orcid.org/0009-0005-9985-1423
+
+The publication DOI and final bibliographic information will be added upon publication. Third-party datasets remain subject to their original licensing and redistribution requirements. See `CITATION.cff` and `LICENSE_STATUS.md` for further information.
 
 ## Verified publication replay
 The original M06/M08 generators ran successfully against staged recovered archives: all 3 main and 50 supplementary CSVs matched the archived bytes. See [test report](docs/REPRODUCTION_TEST_REPORT.md). This is not a full expression-to-result rerun.
