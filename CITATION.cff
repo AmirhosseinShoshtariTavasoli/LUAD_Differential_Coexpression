@@ -1,7 +1,17 @@
 cff-version: 1.2.0
-message: "Please cite the associated manuscript once published. Author metadata must be confirmed before public release."
-title: "Cross-cohort replication of lung adenocarcinoma differential coexpression networks with protein and cellular-context evidence"
+message: "Please cite this repository and the associated manuscript when using these materials."
+title: "Cross-cohort replication of differential co-expression networks in lung adenocarcinoma with transcriptomic and proteomic evidence"
 type: software
 authors:
-  - name: "LUAD study authors (confirm author list before release)"
-version: 0.1.0
+  - given-names: Amirhossein
+    family-names: Shoshtari Tavasoli
+    orcid: "https://orcid.org/0009-0005-9985-1423"
+repository-code: "https://github.com/AmirhosseinShoshtariTavasoli/LUAD_Differential_Coexpression"
+version: "0.1.0"
+keywords:
+  - Lung adenocarcinoma
+  - Differential co-expression
+  - Network reproducibility
+  - Module preservation
+  - Cross-cohort validation
+  - Proteomics
