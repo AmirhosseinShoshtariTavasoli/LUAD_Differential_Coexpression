@@ -1,6 +1,6 @@
 # Cross-cohort replication of differential co-expression networks in lung adenocarcinoma with transcriptomic and proteomic evidence
 
-Research reproducibility archive accompanying the manuscript entitled **Cross-cohort replication of differential co-expression networks in lung adenocarcinoma with transcriptomic and proteomic evidence**, currently under consideration at Biology Direct.
+This repository accompanies the manuscript entitled **Cross-cohort replication of differential co-expression networks in lung adenocarcinoma with transcriptomic and proteomic evidence** and provides the associated computational workflow, reproducibility materials, and supplementary analytical results.
 
 **Release status: publicly accessible research reproducibility archive, not an independently validated end-to-end rerun.**
 
@@ -48,7 +48,7 @@ See [source_catalog.csv](data/source_catalog.csv).
 
 ## Citation and licensing
 
-The associated manuscript is currently under consideration at Biology Direct.
+## Citation and licensing
 
 **Author:** Amirhossein Shoshtari Tavasoli
 
